@@ -5,8 +5,8 @@
 <a href="https://blissos.org/discord">Discord</a> |
 <a href="https://blissos.org/download">Download</a> |
 <a href="https://blissos.org/donate">Donate</a> |
-<a href="https://docs.blissos.org">Documentation</a> |
-<a href="https://knowledgebase.blissos.org">Knowledgebase</a> |
+<a href="https://blissos.github.io/Documentation/">Documentation</a> |
+<a href="https://blissos.github.io/Documentation/knowledgebase/">Knowledgebase</a> |
 <a href="https://blissos.org/support">Support</a>
 
 # Bliss OS Website

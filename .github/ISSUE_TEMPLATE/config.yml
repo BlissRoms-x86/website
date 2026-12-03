@@ -4,17 +4,14 @@ contact_links:
     url: https://blissos.org
     about: 'Bliss OS Website'
   - name: Documentation
-    url: https://docs.blissos.org
-    about: 'Bliss OS Documentation'
+    url: https://blissos.github.io/Documentation/
+    about: 'Bliss OS Documentation (interim GitHub Pages site)'
   - name: Knowledgebase
-    url: https://knowledgebase.blissos.org
-    about: 'Bliss OS Knowledgebase'
+    url: https://blissos.github.io/Documentation/knowledgebase/
+    about: 'Bliss OS Knowledgebase (section of the documentation site)'
   - name: Help
     url: https://blissos.org/discord
     about: 'If you need further assistance, join our Discord server.'
   - name: Documentation issue
-    url: https://github.com/BlissRoms-x86/docs
-    about: 'For documentation issues, report it and/or suggest changes on our documentation repository.'
-  - name: Knowledgebase issue
-    url: https://github.com/BlissRoms-x86/knowledgebase
-    about: 'For knowledgebase issues, report it and/or suggest changes on our knowledgebase repository.'
+    url: https://github.com/BlissOS/Documentation
+    about: 'For documentation issues, report it and/or suggest changes on the BlissOS/Documentation repository.'
