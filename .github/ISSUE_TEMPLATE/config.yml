@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website
+    url: https://blissos.org
+    about: 'Bliss OS Website'
+  - name: Documentation
+    url: https://blissos.github.io/Documentation/
+    about: 'Bliss OS Documentation (interim GitHub Pages site)'
+  - name: Knowledgebase
+    url: https://blissos.github.io/Documentation/knowledgebase/
+    about: 'Bliss OS Knowledgebase (section of the documentation site)'
+  - name: Help
+    url: https://blissos.org/discord
+    about: 'If you need further assistance, join our Discord server.'
+  - name: Documentation issue
+    url: https://github.com/BlissOS/Documentation
+    about: 'For documentation issues, report it and/or suggest changes on the BlissOS/Documentation repository.'

@@ -1,0 +1,25 @@
+# Dependencies
+/node_modules/
+
+# Generated application output
+/.next/
+/out/
+/build/
+/dist/
+/.vinext/
+/.cloudflare/
+/.wrangler/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment and secrets
+.env*
+!.env.example
+.dev.vars*
+*.pem
+
+# Miscellaneous
+.DS_Store
+npm-debug.log*
+.pnpm-debug.log*
+
