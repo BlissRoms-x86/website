@@ -17,6 +17,43 @@ Choose the server that fits the change. Both listen on port 3001, so stop the ru
 | `pnpm dev`            | Everyday editing with vinext on Node.js                            |
 | `pnpm dev:cloudflare` | Checking the Worker runtime, asset delivery and image optimization |
 
+## Sync the release catalog
+
+Wait until the build, changelog and checksum files are publicly visible on SourceForge. The [sync workflow](.github/workflows/sync-releases.yml) runs only on request. It has no schedule and ignores ordinary pushes.
+
+- **From GitHub**, open **Actions → Sync release catalog → Run workflow**, select the default branch and run it. Runs started on other branches are skipped.
+- **From the release pipeline**, send the `blissos-release-published` event after the upload finishes. The workflow reads the public file tree, so the sender only needs to supply the event name.
+
+### Connect a publishing pipeline
+
+Install the workflow on the website repository’s default branch first. In the publishing job, set `GH_TOKEN` to a GitHub App installation token or a fine-grained token with **Contents → Read and write** on the website repository. Store credentials in the publishing system’s secrets. A different repository’s built-in token cannot write to this one.
+
+Run this command with the [GitHub CLI](https://cli.github.com/) in the publishing job. Change the repository name if deploying a fork.
+
+```sh
+gh api --method POST repos/BlissRoms-x86/website/dispatches \
+  -f event_type=blissos-release-published
+```
+
+A successful [dispatch request](https://docs.github.com/en/rest/repos/repos#create-a-repository-dispatch-event) means GitHub accepted the event. Check **Actions → Sync release catalog** for the result. The website job uses its own `GITHUB_TOKEN` to push only [the generated catalog](src/data/releases.json). No changes means no commit. The repository must allow the workflow to write to the default branch. If branch rules require a pull request, use the local steps below and submit the catalog for review.
+
+### Run locally
+
+```sh
+pnpm releases:sync
+git diff -- src/data/releases.json
+```
+
+`pnpm releases:discover` inventories the public directories in `out/releases.json`. On incomplete discovery, inspect `out/releases.partial.json` and the command output. The sync stops before generation. Once the source is available, rerun the full sync. Use `pnpm releases:catalog` alone only when you intend to reuse the last successful inventory.
+
+Check that new builds appear under the right version on `/download#releases`. Try an edition and device filter, expand a changelog and compare a copied checksum with the file on SourceForge. Check `/download?category=ota#releases` for updates and `/download?category=legacy#releases` for older packages.
+
+### Publish the update
+
+Workers Builds picks up the catalog commit when Git integration watches the default branch as its production branch and includes `src/data/releases.json`. Confirm that the deployment succeeded and check the new entry on the live site. For manual deployments, follow [Deploy](#deploy). The sync job needs no Cloudflare credentials.
+
+If a push fails because the branch advanced during discovery, rerun the workflow against the new head. The workflow never force-pushes.
+
 ## Production preview
 
 ```sh

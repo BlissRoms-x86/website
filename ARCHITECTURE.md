@@ -12,6 +12,16 @@ If ISO availability changes, review the [homepage](src/features/home/components)
 
 Keep the Bliss OS 15 screenshots until the team approves replacements. Update the [gallery](src/features/home/data/screenshots.ts), captions, image dimensions and [social preview](src/config/site.ts) together.
 
+## Download catalog
+
+The [release history](src/features/downloads/components/release-history.tsx) reads [the committed catalog](src/data/releases.json) on the server. [Sync the catalog](BUILD.md#sync-the-release-catalog) after publishing or correcting files. A sync leaves the release announcement, support status and recommended download in [release.ts](src/config/release.ts) unchanged.
+
+1. [Discovery](scripts/discover-releases.ts) walks the public SourceForge directories. The [parser](scripts/sourceforge.ts) checks directory totals and pairs packages with changelogs and checksum files. Inspect unmatched files in the local inventory when a build lacks metadata.
+2. [Generation](scripts/generate-releases.ts) checks the inventory and groups builds by category, series and version using the [release schemas](src/services/downloads/schemas.ts). The full file path distinguishes builds that share a version. Fix parsing or grouping in the scripts and regenerate the JSON.
+3. [Download filters](src/features/downloads/components/release-filters.tsx) use the `category`, `edition` and `target` query parameters. The version navigation and file count follow the matching builds. ISO images appear by default.
+
+Package links go directly to SourceForge. [Release details](src/features/downloads/components/release-details.tsx) request individual files from [the preview route](src/app/api/releases/file/route.ts) when a visitor opens a preview or copies a checksum. The [reader](src/services/downloads/release-file.server.ts) accepts only cataloged companion files and limits each preview to 128 KiB. Visitors can download the original file if the preview fails.
+
 ## Projects and contributor tasks
 
 **Adding a task** — In [`tasks.tsx`](src/features/contribute/data/tasks.tsx), choose a track from `taskLabels` and describe the first step someone can take. Give each link a `label` and an `href`. If another page points to the task, use a stable ID. Try the track filter and open the direct link in a new tab.
@@ -60,7 +70,7 @@ Use [Input](src/components/ui/input.tsx), [Textarea](src/components/ui/textarea.
 
 ## Networking
 
-The site uses static release information. Mounting the [query provider](src/components/providers/query-provider.tsx) makes no requests. The browser shares one query client and each server render gets a fresh one. Query Devtools appear only in development.
+Mounting the [query provider](src/components/providers/query-provider.tsx) makes no requests. The browser shares one query client and each server render gets a fresh one. Query Devtools appear only in development.
 
 For a feature that needs JSON, pass the URL, a Zod schema and the query signal to [fetchJson](src/lib/api/client.ts). React Query owns retries. The default cache stays fresh for one minute. Keep endpoint-specific code with its feature until other features need it.
 

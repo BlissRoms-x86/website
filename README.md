@@ -29,6 +29,10 @@ pnpm dev
 
 Open [localhost:3001](http://localhost:3001). You can edit the site without credentials. Analytics and ads stay off during local development.
 
+## Refresh the downloads
+
+After uploading a build and its supporting files to [SourceForge](https://sourceforge.net/projects/blissos-x86/files/), run **Actions → Sync release catalog → Run workflow** on the default branch. The workflow commits changes directly. For local updates and release pipeline integration, see [Sync the release catalog](BUILD.md#sync-the-release-catalog).
+
 ## Make a change
 
 The [editing guide](ARCHITECTURE.md) shows where each page gets its content. For Worker previews, deployment, analytics, ads and rollback, see the [build guide](BUILD.md).
