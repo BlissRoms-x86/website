@@ -37,6 +37,9 @@ export function parseDirectory(directory: string, html: string) {
 
     const href = cells.match(/<a\b[^>]*\bhref=["']([^"']+)["']/i)?.[1];
     if (!href) throw new Error("Missing file link");
+    // SourceForge renders parent navigation as a folder outside the item total.
+    if (folder && (href === ".." || href === "../")) continue;
+
     const link = new URL(href, base);
     const name = decodeURIComponent(
       link.pathname.slice(base.pathname.length).replace(folder ? /\/$/ : /\/download$/, ""),
