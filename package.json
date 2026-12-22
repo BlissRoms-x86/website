@@ -5,6 +5,8 @@
   "private": true,
   "scripts": {
     "releases:discover": "node scripts/discover-releases.ts",
+    "releases:catalog": "node scripts/generate-releases.ts",
+    "releases:sync": "pnpm run releases:discover && pnpm run releases:catalog",
     "dev": "vite dev --config vite.local.config.ts --port 3001",
     "dev:cloudflare": "vite dev --port 3001",
     "build": "vite build",
