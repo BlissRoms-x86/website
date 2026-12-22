@@ -2,6 +2,8 @@ import { DownloadSimpleIcon } from "@phosphor-icons/react/dist/ssr/DownloadSimpl
 
 import { ActionLink } from "@/components/ui/action-link";
 
+import { ReleaseDetails } from "@/features/downloads/components/release-details";
+
 import type { Release } from "@/services/downloads/schemas";
 import { fileUrl } from "@/services/downloads/sourceforge";
 
@@ -18,6 +20,7 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
           asset.edition && asset.target && asset.target !== "x86_64_tablet"
             ? asset.target + " · " + asset.edition
             : filename;
+        const paths = asset.changelog ? [asset.changelog, ...asset.checksums] : asset.checksums;
         const date = asset.buildDate ?? asset.modified;
         return (
           <li key={asset.path}>
@@ -42,6 +45,7 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
                 <span className="sr-only">Download</span>
               </span>
             </ActionLink>
+            {paths.length > 0 && <ReleaseDetails paths={paths} />}
           </li>
         );
       })}
