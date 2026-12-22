@@ -3,31 +3,18 @@
 import { type ReactNode, useId, useState } from "react";
 
 import { CopyIcon } from "@phosphor-icons/react/dist/csr/Copy";
-import { queryOptions, useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 
 import { ActionLink } from "@/components/ui/action-link";
 import { IconButton } from "@/components/ui/icon-button";
 
 import { Changelog } from "@/features/downloads/components/changelog";
+import { useFetchChecksum, useReleaseFile } from "@/features/downloads/hooks/useReleaseFile";
 
-import { fetchJson } from "@/lib/api/client";
-
-import { releaseFileSchema } from "@/services/downloads/release-file";
 import { downloadUrl } from "@/services/downloads/sourceforge";
 
-function fileQuery(path: string) {
-  return queryOptions({
-    queryKey: ["release-file", path],
-    queryFn: ({ signal }) =>
-      fetchJson("/api/releases/file?" + new URLSearchParams({ path }), releaseFileSchema, signal),
-    staleTime: 3_600_000,
-    retry: false,
-  });
-}
-
 function Preview({ path }: Readonly<{ path: string }>) {
-  const { data, isFetching, refetch } = useQuery(fileQuery(path));
+  const { data, isFetching, refetch } = useReleaseFile(path);
   if (!data)
     return (
       <div role="status">
@@ -67,17 +54,14 @@ export function ReleaseDetails({ children, changelog, checksums, filename }: Det
   const [active, setActive] = useState<string | null>(null);
   const [copying, setCopying] = useState(false);
   const id = useId();
-  const client = useQueryClient();
+  const fetchChecksum = useFetchChecksum();
   const paths = changelog ? [changelog, ...checksums] : checksums;
   const checksum = checksums.find((path) => path === active) ?? checksums[0];
 
   async function copyChecksum(path: string) {
     setCopying(true);
     try {
-      const value = client.fetchQuery(fileQuery(path)).then((file) => {
-        if (file.kind !== "checksum") throw new Error("Expected a checksum");
-        return file.text;
-      });
+      const value = fetchChecksum(path);
       // Safari requires the clipboard call to start during the click.
       if (typeof ClipboardItem !== "undefined" && navigator.clipboard?.write) {
         await navigator.clipboard.write([
