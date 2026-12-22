@@ -48,7 +48,7 @@ export function NetworkDiagram({ active, onSelect }: DiagramProps) {
       </div>
       {nodes.map(({ icon: Icon, label }, i) => (
         <button
-          className="relative grid place-items-center gap-1.5 bg-page px-2 py-1 text-[clamp(11px,2.4cqw,15px)] font-semibold text-muted hover:text-brand aria-pressed:text-brand max-sm:min-h-14 max-sm:px-1 max-sm:text-xs [&_svg]:text-[max(21px,5.7cqw)] max-sm:[&_svg]:size-6"
+          className="relative grid place-items-center gap-1.5 bg-page px-2 py-1 text-[clamp(11px,2.4cqw,15px)] font-semibold text-muted-foreground hover:text-brand aria-pressed:text-brand max-sm:min-h-14 max-sm:px-1 max-sm:text-xs [&_svg]:text-[max(21px,5.7cqw)] max-sm:[&_svg]:size-6"
           type="button"
           key={label}
           aria-pressed={i === active}

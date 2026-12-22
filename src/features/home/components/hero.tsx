@@ -31,7 +31,7 @@ export function Hero() {
             <br />
             <em>your PC.</em>
           </h1>
-          <p className="max-w-[23em] text-[clamp(17px,1.45vw,21px)] leading-relaxed text-pretty text-muted max-nav:mx-auto max-nav:max-w-[28em] max-sm:mx-0 max-sm:text-base max-sm:leading-6">
+          <p className="max-w-[23em] text-[clamp(17px,1.45vw,21px)] leading-relaxed text-pretty text-muted-foreground max-nav:mx-auto max-nav:max-w-[28em] max-sm:mx-0 max-sm:text-base max-sm:leading-6">
             Run Android apps on your PC with desktop windows, a dock and keyboard controls.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-5 max-nav:justify-center max-lg:gap-3 max-sm:mt-5 max-sm:justify-start max-sm:gap-x-4 max-sm:gap-y-1 max-sm:[&_.primary>svg:last-child]:hidden max-compact:[&_.textlink_svg]:hidden">
@@ -44,7 +44,7 @@ export function Hero() {
               Release status <ArrowRightIcon />
             </ActionLink>
           </div>
-          <small className="mt-4 block text-[13px] text-muted max-sm:mt-3 max-sm:text-xs">
+          <small className="mt-4 block text-[13px] text-muted-foreground max-sm:mt-3 max-sm:text-xs">
             Open source · {release.notice}
           </small>
           <div className="mt-10 flex divide-x divide-line max-nav:mt-7 max-nav:justify-center max-sm:order-last max-sm:mt-7 max-sm:grid max-sm:w-full max-sm:grid-cols-3 max-sm:[&_a]:min-h-12 max-sm:[&_a]:flex-col max-sm:[&_a]:justify-center max-sm:[&_a]:gap-1.5 max-sm:[&_a]:px-0">

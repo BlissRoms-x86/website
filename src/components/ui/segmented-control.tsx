@@ -48,7 +48,7 @@ export function SegmentedControl({
               />
               <span
                 className={cn(
-                  "flex min-h-9 items-center justify-center gap-1.5 rounded-full text-xs font-semibold whitespace-nowrap text-muted peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-4 peer-focus-visible:outline-current peer-not-checked:hover:text-ink @md:text-[13px] pointer-coarse:min-h-11 effects:transition-colors effects:duration-200",
+                  "flex min-h-9 items-center justify-center gap-1.5 rounded-full text-xs font-semibold whitespace-nowrap text-muted-foreground peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-4 peer-focus-visible:outline-current peer-not-checked:hover:text-ink @md:text-[13px] pointer-coarse:min-h-11 effects:transition-colors effects:duration-200",
                   Icon &&
                     "@max-md:gap-1 @max-xs:gap-0.5 @max-xs:text-[11px] max-nav:pointer-coarse:min-h-10",
                 )}

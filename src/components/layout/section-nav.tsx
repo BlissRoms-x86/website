@@ -34,7 +34,7 @@ export function SectionNav({ label, items }: SectionNavProps) {
     >
       <p
         aria-hidden="true"
-        className="mb-3 pl-4 text-xs font-semibold tracking-widest text-muted uppercase max-nav:hidden"
+        className="mb-3 pl-4 text-xs font-semibold tracking-widest text-muted-foreground uppercase max-nav:hidden"
       >
         On this page
       </p>
@@ -47,7 +47,7 @@ export function SectionNav({ label, items }: SectionNavProps) {
             key={id}
             href={"#" + id}
             aria-current={id === active ? "location" : undefined}
-            className="flex min-h-10 shrink-0 items-center rounded-full px-3 text-[13px] font-medium text-muted hover:text-brand focus-visible:-outline-offset-2 aria-[current=location]:text-brand max-nav:whitespace-nowrap max-nav:aria-[current=location]:bg-surface max-nav:aria-[current=location]:font-semibold max-nav:aria-[current=location]:shadow-sm wide:min-h-12 wide:rounded-l-none wide:rounded-r-xl wide:border-l-2 wide:border-line wide:px-4 wide:text-sm wide:hover:bg-soft/60 wide:aria-[current=location]:border-brand wide:aria-[current=location]:bg-soft"
+            className="flex min-h-10 shrink-0 items-center rounded-full px-3 text-[13px] font-medium text-muted-foreground hover:text-brand focus-visible:-outline-offset-2 aria-[current=location]:text-brand max-nav:whitespace-nowrap max-nav:aria-[current=location]:bg-surface max-nav:aria-[current=location]:font-semibold max-nav:aria-[current=location]:shadow-sm wide:min-h-12 wide:rounded-l-none wide:rounded-r-xl wide:border-l-2 wide:border-line wide:px-4 wide:text-sm wide:hover:bg-soft/60 wide:aria-[current=location]:border-brand wide:aria-[current=location]:bg-soft"
           >
             <span className={shortLabel ? "max-nav:hidden" : undefined}>{title}</span>
             {shortLabel && <span className="nav:hidden">{shortLabel}</span>}

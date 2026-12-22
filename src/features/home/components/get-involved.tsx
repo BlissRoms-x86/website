@@ -37,7 +37,7 @@ export function GetInvolved() {
             <Icon size={27} />
             <div>
               <h3>{label}</h3>
-              <p className="mt-2 text-muted">{body}</p>
+              <p className="mt-2 text-muted-foreground">{body}</p>
             </div>
             <ArrowRightIcon size={20} />
           </ActionLink>

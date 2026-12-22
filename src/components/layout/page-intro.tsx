@@ -41,7 +41,7 @@ export function PageIntro({ topic, artwork }: PageIntroProps) {
             <br />
             <em>{emphasis}</em>
           </h1>
-          <p className="mb-7 max-w-[24em] text-[clamp(17px,1.42vw,21px)] leading-relaxed text-pretty text-muted max-nav:mx-auto max-sm:mx-0 max-sm:mb-5 max-sm:text-base max-sm:leading-6">
+          <p className="mb-7 max-w-[24em] text-[clamp(17px,1.42vw,21px)] leading-relaxed text-pretty text-muted-foreground max-nav:mx-auto max-sm:mx-0 max-sm:mb-5 max-sm:text-base max-sm:leading-6">
             {description}
           </p>
           <div className="flex flex-wrap items-center gap-5 max-nav:justify-center max-sm:justify-start max-sm:gap-x-4 max-sm:gap-y-1 max-[390px]:[&_.btn_svg]:hidden max-compact:[&_.textlink_svg]:hidden">

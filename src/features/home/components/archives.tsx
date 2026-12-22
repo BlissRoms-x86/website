@@ -17,7 +17,7 @@ export function Archives() {
         <SectionHeading
           className="text-3xl"
           description="No updates or official support."
-          descriptionClassName="mt-2 text-muted"
+          descriptionClassName="mt-2 text-muted-foreground"
         >
           Earlier releases
         </SectionHeading>

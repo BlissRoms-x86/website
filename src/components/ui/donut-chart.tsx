@@ -23,7 +23,7 @@ export function DonutChart({ groups, totalLabel }: DonutChartProps) {
   return (
     <div className="flex items-center justify-between">
       <b
-        className="flex size-[32cqw] flex-col items-center justify-center rounded-full text-[2.35cqw] font-medium text-muted effects:animate-[donut-draw_1.25s_ease-out_backwards] effects:[mask:radial-gradient(closest-side,black_72%,transparent_73%),conic-gradient(black_var(--sweep),transparent_0)]"
+        className="flex size-[32cqw] flex-col items-center justify-center rounded-full text-[2.35cqw] font-medium text-muted-foreground effects:animate-[donut-draw_1.25s_ease-out_backwards] effects:[mask:radial-gradient(closest-side,black_72%,transparent_73%),conic-gradient(black_var(--sweep),transparent_0)]"
         style={{ background: chartGradient(groups, total) }}
       >
         <span className="text-[8cqw] leading-none font-[650] text-ink">{total}</span>

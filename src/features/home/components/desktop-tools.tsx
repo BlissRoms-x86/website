@@ -33,7 +33,9 @@ export function DesktopTools() {
           <h3 className="text-2xl lg:text-3xl">
             Smart Dock <ArrowUpRightIcon className="inline size-5 text-brand" />
           </h3>
-          <p className="mt-2 text-muted">Pin favorites and switch apps from the taskbar.</p>
+          <p className="mt-2 text-muted-foreground">
+            Pin favorites and switch apps from the taskbar.
+          </p>
           <div
             className="tray absolute top-24 left-1/2 flex w-[min(78%,440px)] -translate-1/2 -rotate-5 justify-center gap-[3%] rounded-[10%/46%] border border-line bg-surface/65 p-3 shadow-[inset_0_2px_2px_white,0_13px_22px_#174c9c24] max-sm:top-19"
             aria-hidden="true"
@@ -56,7 +58,9 @@ export function DesktopTools() {
           <h3 className="text-2xl lg:text-3xl">
             XTMapper <ArrowUpRightIcon className="inline size-5 text-brand" />
           </h3>
-          <p className="mt-2 text-muted">Map touch controls to keys. Try W, A, S or D.</p>
+          <p className="mt-2 text-muted-foreground">
+            Map touch controls to keys. Try W, A, S or D.
+          </p>
           <div
             className="keyboard absolute top-6 left-1/2 grid w-51 -translate-x-1/2 -rotate-9 grid-cols-3 gap-2.5 text-[#261a4e] max-sm:top-4 max-sm:w-44"
             aria-hidden="true"

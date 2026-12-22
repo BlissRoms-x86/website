@@ -31,7 +31,7 @@ export function ReleaseMilestones() {
         {milestones.map(({ state, title, body }) => (
           <li
             className={cn(
-              "relative border-l border-line pb-9 pl-9 before:absolute before:top-2 before:-left-1.75 before:size-3.25 before:rounded-full before:bg-current before:ring-5 before:ring-page last:pb-0 data-[state=done]:text-brand data-[state=open]:text-muted data-[state=open]:before:border-2 data-[state=open]:before:bg-page data-[state=working]:text-success max-sm:pl-6",
+              "relative border-l border-line pb-9 pl-9 before:absolute before:top-2 before:-left-1.75 before:size-3.25 before:rounded-full before:bg-current before:ring-5 before:ring-page last:pb-0 data-[state=done]:text-brand data-[state=open]:text-muted-foreground data-[state=open]:before:border-2 data-[state=open]:before:bg-page data-[state=working]:text-success max-sm:pl-6",
               filterClasses[state],
             )}
             key={title}
@@ -39,7 +39,7 @@ export function ReleaseMilestones() {
           >
             <span className="text-xs font-semibold tracking-widest uppercase">{labels[state]}</span>
             <h3 className="mt-1">{title}</h3>
-            <p className="text-muted">{body}</p>
+            <p className="text-muted-foreground">{body}</p>
           </li>
         ))}
       </ol>

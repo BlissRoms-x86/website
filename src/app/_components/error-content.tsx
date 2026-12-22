@@ -15,7 +15,7 @@ export function ErrorContent({ heading, description, onRetry }: ErrorContentProp
     >
       {!onRetry && <p className="font-mono text-sm font-bold text-brand">404</p>}
       <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">{heading}</h1>
-      {description && <p className="max-w-prose text-muted">{description}</p>}
+      {description && <p className="max-w-prose text-muted-foreground">{description}</p>}
       <div className="mt-3 flex flex-wrap justify-center gap-3">
         {onRetry && (
           <Button type="button" onClick={onRetry}>

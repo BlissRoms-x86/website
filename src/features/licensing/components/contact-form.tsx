@@ -79,7 +79,7 @@ export function ContactForm() {
               <Icon
                 aria-hidden="true"
                 size={20}
-                className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted"
+                className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-muted-foreground"
               />
               <Input
                 {...fieldAttributes(id, errors[id]?.message)}
@@ -111,7 +111,7 @@ export function ContactForm() {
             Open email app <ArrowUpRightIcon size={19} aria-hidden="true" />
           </Button>
           <div
-            className="text-sm font-normal text-muted max-sm:w-full max-sm:text-center"
+            className="text-sm font-normal text-muted-foreground max-sm:w-full max-sm:text-center"
             aria-live="polite"
           >
             {errors.root?.email?.message ??

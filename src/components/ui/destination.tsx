@@ -45,7 +45,7 @@ export function Destination({ href, label, quiet = false }: DestinationProps) {
       href={href}
       className={
         quiet
-          ? "inline-flex w-fit items-center gap-2 text-muted hover:text-brand"
+          ? "inline-flex w-fit items-center gap-2 text-muted-foreground hover:text-brand"
           : "group inline-flex items-center gap-1.5 text-[15px] font-semibold text-brand hover:text-ink"
       }
     >

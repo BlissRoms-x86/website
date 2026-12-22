@@ -1,11 +1,12 @@
 @import "tailwindcss";
+@import "shadcn/tailwind.css";
 
 :root {
   color-scheme: light;
   --base: #fbfcff;
   --panel: white;
   --ink: #00212e;
-  --muted: #545e73;
+  --muted-foreground: #545e73;
   --blue: #0060aa;
   --line: #172b551c;
   --soft: #e4f3ff;
@@ -19,7 +20,7 @@
   --base: #061923;
   --panel: #0d2735;
   --ink: #f6f7ff;
-  --muted: #abc4d2;
+  --muted-foreground: #abc4d2;
   --blue: #68ceff;
   --line: #b9e8ff29;
   --soft: #103448;
@@ -59,7 +60,25 @@
   --color-brand: var(--blue);
   --color-bliss-blue: #0060aa;
   --color-bliss-cyan: #00a8ec;
-  --color-muted: var(--muted);
+  --color-background: var(--base);
+  --color-foreground: var(--ink);
+  --color-card: var(--panel);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--panel);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--blue);
+  --color-primary-foreground: var(--base);
+  --color-secondary: var(--soft);
+  --color-secondary-foreground: var(--blue);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--soft);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--error);
+  --color-destructive-foreground: var(--panel);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--blue);
   --color-line: var(--line);
   --color-soft: var(--soft);
   --color-success: var(--green);

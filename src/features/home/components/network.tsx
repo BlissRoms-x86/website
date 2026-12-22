@@ -35,7 +35,7 @@ export function Network() {
             className="net-description mt-7 min-h-43 border-t border-line pt-6 max-sm:mt-0 max-sm:min-h-38 max-sm:pt-5 max-sm:[&_a]:mt-1 max-sm:[&_a]:min-h-11 max-sm:[&_p]:mx-auto max-sm:[&_p]:mt-2"
           >
             <h3>{title}</h3>
-            <p className="mt-3 max-w-[38ch] text-muted">{description}</p>
+            <p className="mt-3 max-w-[38ch] text-muted-foreground">{description}</p>
             <ActionLink variant="text" className="mt-4 text-brand" href={projectLinks[id]}>
               Explore project <ArrowRightIcon />
             </ActionLink>

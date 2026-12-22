@@ -24,7 +24,7 @@ export function Toaster() {
       icons={{
         success: <CheckCircleIcon size={20} className="text-success" aria-hidden="true" />,
         error: <WarningCircleIcon size={20} className="text-error" aria-hidden="true" />,
-        info: <InfoIcon size={20} className="text-muted" aria-hidden="true" />,
+        info: <InfoIcon size={20} className="text-muted-foreground" aria-hidden="true" />,
         close: <XIcon size={16} aria-hidden="true" />,
       }}
       toastOptions={{
@@ -38,10 +38,10 @@ export function Toaster() {
         },
         classNames: {
           title: "text-sm! font-medium!",
-          description: "text-xs! text-muted!",
+          description: "text-xs! text-muted-foreground!",
           icon: "size-5! shrink-0!",
           closeButton:
-            "top-1/2! right-2! left-auto! size-8! -translate-y-1/2! transform-none! rounded-md! border-0! bg-transparent! text-muted! shadow-none! hover:bg-soft! hover:text-ink!",
+            "top-1/2! right-2! left-auto! size-8! -translate-y-1/2! transform-none! rounded-md! border-0! bg-transparent! text-muted-foreground! shadow-none! hover:bg-soft! hover:text-ink!",
         },
       }}
     />
