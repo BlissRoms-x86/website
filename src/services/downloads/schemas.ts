@@ -23,9 +23,11 @@ export const assetSchema = z.object({
   checksums: z.array(path),
 });
 
+export const categorySchema = z.enum(["iso", "ota", "legacy"]);
+
 const release = z.object({
   id: z.string().min(1),
-  category: z.enum(["iso", "ota", "legacy"]),
+  category: categorySchema,
   series: z.string().min(1),
   version: z
     .string()

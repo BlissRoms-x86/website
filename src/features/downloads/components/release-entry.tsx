@@ -7,7 +7,7 @@ import { ReleaseDetails } from "@/features/downloads/components/release-details"
 import { cn } from "@/lib/utils";
 
 import type { Release } from "@/services/downloads/schemas";
-import { fileUrl } from "@/services/downloads/sourceforge";
+import { downloadUrl } from "@/services/downloads/sourceforge";
 
 type Asset = Release["assets"][number];
 const previewCount = 3;
@@ -26,7 +26,7 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
         const hasDetails = Boolean(asset.changelog || asset.checksums.length);
         const download = (
           <ActionLink
-            href={fileUrl(asset.path).href + "/download"}
+            href={downloadUrl(asset.path)}
             title={filename}
             className={cn(
               "group flex min-w-0 flex-1 items-center gap-3 px-4 py-3 focus-visible:-outline-offset-2 sm:gap-5",

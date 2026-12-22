@@ -1,13 +1,11 @@
 import type { z } from "zod";
 
-import catalog from "@/data/releases.json";
-
+import { releases } from "./catalog.server";
 import type { releaseFileSchema } from "./release-file";
-import { catalogSchema } from "./schemas";
 import { fileUrl, sourceForgeRoot } from "./sourceforge";
 
 const files = new Map<string, string>();
-for (const { assets } of catalogSchema.parse(catalog).releases) {
+for (const { assets } of releases) {
   for (const asset of assets) {
     if (asset.changelog) files.set(asset.changelog, asset.path);
     for (const checksum of asset.checksums) files.set(checksum, asset.path);

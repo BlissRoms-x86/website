@@ -1,4 +1,4 @@
-import { fileUrl, sourceForgeRoot } from "../src/services/downloads/sourceforge.ts";
+import { downloadUrl, fileUrl, sourceForgeRoot } from "../src/services/downloads/sourceforge.ts";
 
 export type SourceFile = {
   path: string;
@@ -97,7 +97,7 @@ export function inventory(files: SourceFile[]) {
     for (const companion of companions) remaining.delete(companion);
     return {
       ...file,
-      download: fileUrl(path).href + "/download",
+      download: downloadUrl(path),
       version: stem.match(/-v(\d+(?:\.\d+)+)/i)?.[1] ?? null,
       buildDate: date ? [date.slice(0, 4), date.slice(4, 6), date.slice(6)].join("-") : null,
       architecture: (stem.match(/x86_64/i) ?? stem.match(/x86/i))?.[0] ?? null,

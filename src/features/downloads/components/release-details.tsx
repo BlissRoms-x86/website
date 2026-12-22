@@ -14,7 +14,7 @@ import { Changelog } from "@/features/downloads/components/changelog";
 import { fetchJson } from "@/lib/api/client";
 
 import { releaseFileSchema } from "@/services/downloads/release-file";
-import { fileUrl } from "@/services/downloads/sourceforge";
+import { downloadUrl } from "@/services/downloads/sourceforge";
 
 function fileQuery(path: string) {
   return queryOptions({
@@ -144,7 +144,7 @@ export function ReleaseDetails({ children, changelog, checksums, filename }: Det
             {active === path && <Preview path={path} />}
             <ActionLink
               className="mt-2 inline-flex py-1 text-xs font-semibold text-brand hover:underline"
-              href={fileUrl(path).href + "/download"}
+              href={downloadUrl(path)}
             >
               Download {path === changelog ? "changelog" : "checksum file"}
             </ActionLink>

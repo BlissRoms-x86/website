@@ -15,8 +15,8 @@ import {
 
 import { externalRoutes } from "@/config/routes";
 
-import catalog from "@/data/releases.json";
-import { type Release, catalogSchema } from "@/services/downloads/schemas";
+import { releases } from "@/services/downloads/catalog.server";
+import type { Release } from "@/services/downloads/schemas";
 import { sourceForgeRoot } from "@/services/downloads/sourceforge";
 
 type Category = Release["category"];
@@ -37,8 +37,6 @@ const categories = [
     note: "These older releases include experimental builds and nightlies. They’re unsupported.",
   },
 ] as const satisfies readonly { value: Category; label: string; note: string }[];
-
-const { releases } = catalogSchema.parse(catalog);
 
 function versionLabel({ series, version }: Release) {
   const suffix = version ?? "(unversioned)";
