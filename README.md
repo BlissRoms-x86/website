@@ -33,6 +33,10 @@ Open [localhost:3001](http://localhost:3001). You can edit the site without cred
 
 After uploading a build and its supporting files to [SourceForge](https://sourceforge.net/projects/blissos-x86/files/), run **Actions → Sync release catalog → Run workflow** on the default branch. The workflow commits changes directly. For local updates and release pipeline integration, see [Sync the release catalog](BUILD.md#sync-the-release-catalog).
 
+## Release API
+
+Fetch the [public release catalog](https://blissos.org/api/releases) as JSON, or request a single category such as [ISO images](https://blissos.org/api/releases?category=iso). See the [API guide](ARCHITECTURE.md#release-api) for response fields and examples.
+
 ## Make a change
 
 The [editing guide](ARCHITECTURE.md) shows where each page gets its content. For Worker previews, deployment, analytics, ads and rollback, see the [build guide](BUILD.md).

@@ -22,6 +22,36 @@ The [release history](src/features/downloads/components/release-history.tsx) rea
 
 Package links go directly to SourceForge. [Release details](src/features/downloads/components/release-details.tsx) request individual files from [the preview route](src/app/api/releases/file/route.ts) when a visitor opens a preview or copies a checksum. The [reader](src/services/downloads/release-file.server.ts) accepts only cataloged companion files and limits each preview to 128 KiB. Visitors can download the original file if the preview fails.
 
+## Release API
+
+`GET /api/releases` returns the deployed catalog as JSON. It requires no credentials and supports cross-origin reads. The [route](src/app/api/releases/route.ts) and website share the same [validated data](src/services/downloads/catalog.server.ts). Listing releases makes no requests to SourceForge.
+
+| Request                             | Contents                           |
+| ----------------------------------- | ---------------------------------- |
+| `GET /api/releases`                 | All release groups                 |
+| `GET /api/releases?category=iso`    | ISO installation images            |
+| `GET /api/releases?category=ota`    | OTA packages                       |
+| `GET /api/releases?category=legacy` | Historical and experimental builds |
+
+Use a single lowercase category or omit the parameter. Empty, unknown or repeated categories return HTTP 400 with a JSON `error` message. The website’s edition and device filters apply in the UI. API clients can filter the returned assets by `edition` and `target`.
+
+The response contains a `releases` array. Each group has an `id`, `category`, `series`, nullable `version` and an `assets` array. Use the full asset `path` to distinguish builds of the same version. The first entry in the catalog carries no guarantee of support or stability.
+
+Each asset retains its [catalog fields](src/services/downloads/schemas.ts) and adds three SourceForge links or link collections.
+
+- `downloadUrl` downloads the package.
+- `changelogUrl` downloads the original changelog or is `null` when unavailable.
+- `checksumUrls` lists checksum file URLs in the same order as `checksums`. It is empty when no files are available.
+
+For example, list the download URLs for generic FOSS images with [jq](https://jqlang.org/).
+
+```sh
+curl -fsS 'https://blissos.org/api/releases?category=iso' |
+  jq -r '.releases[].assets[] | select(.edition == "FOSS" and .target == "Generic") | .downloadUrl'
+```
+
+Successful responses allow browser caching for one minute and shared caching for five minutes. After a [catalog sync](BUILD.md#sync-the-release-catalog), the site must deploy the new commit before the API can serve it.
+
 ## Projects and contributor tasks
 
 **Adding a task** — In [`tasks.tsx`](src/features/contribute/data/tasks.tsx), choose a track from `taskLabels` and describe the first step someone can take. Give each link a `label` and an `href`. If another page points to the task, use a stable ID. Try the track filter and open the direct link in a new tab.
