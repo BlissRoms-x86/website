@@ -13,14 +13,13 @@ import "./globals.css";
 export default function GlobalErrorPage({ reset }: ErrorPageProps) {
   return (
     <html lang={site.language} className={fontVariables} suppressHydrationWarning>
-      <body className="flex min-h-dvh flex-col">
+      <head>
+        <title>Website error · Bliss OS</title>
+      </head>
+      <body>
         <ThemeProvider>
-          <main id="main-content" tabIndex={-1} className="flex-1">
-            <ErrorContent
-              heading="Something went wrong."
-              description="Bliss OS couldn't load."
-              onRetry={reset}
-            />
+          <main id="main-content" tabIndex={-1}>
+            <ErrorContent kind="site" onRetry={reset} />
           </main>
         </ThemeProvider>
       </body>

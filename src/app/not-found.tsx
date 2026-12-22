@@ -9,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function NotFound() {
-  return <ErrorContent heading="Page not found" />;
+  return <ErrorContent kind="missing" />;
 }
