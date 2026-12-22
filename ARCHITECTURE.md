@@ -20,7 +20,7 @@ The [release history](src/features/downloads/components/release-history.tsx) rea
 2. [Generation](scripts/generate-releases.ts) checks the inventory and groups builds by category, series and version using the [release schemas](src/services/downloads/schemas.ts). The full file path distinguishes builds that share a version. Fix parsing or grouping in the scripts and regenerate the JSON.
 3. [Download filters](src/features/downloads/components/release-filters.tsx) use the `category`, `edition` and `target` query parameters. The version navigation and file count follow the matching builds. ISO images appear by default.
 
-Package links go directly to SourceForge. [Release details](src/features/downloads/components/release-details.tsx) request individual files from [the preview route](src/app/api/releases/file/route.ts) when a visitor opens a preview or copies a checksum. The [reader](src/services/downloads/release-file.server.ts) accepts only cataloged companion files and limits each preview to 128 KiB. Visitors can download the original file if the preview fails.
+Package links go directly to SourceForge. [Release details](src/features/downloads/components/release-details.tsx) request individual files from [the preview route](src/app/api/releases/file/route.ts) when a visitor opens a preview or copies a checksum. The [query hooks](src/features/downloads/hooks/useReleaseFile.ts) share a cache key for each file, so copying a previewed checksum can reuse the same result. The [download client](src/services/downloads/client.ts) passes the cancellation signal and response schema to `fetchJson`. The [reader](src/services/downloads/release-file.server.ts) accepts only cataloged companion files and limits each preview to 128 KiB. Visitors can download the original file if the preview fails.
 
 ## Release API
 
@@ -50,7 +50,16 @@ curl -fsS 'https://blissos.org/api/releases?category=iso' |
   jq -r '.releases[].assets[] | select(.edition == "FOSS" and .target == "Generic") | .downloadUrl'
 ```
 
-Successful responses allow browser caching for one minute and shared caching for five minutes. After a [catalog sync](BUILD.md#sync-the-release-catalog), the site must deploy the new commit before the API can serve it.
+### Release caching
+
+The two release routes use the [Workers Cache API](https://developers.cloudflare.com/workers/runtime-apis/cache/) through a [shared helper](src/services/downloads/cache.server.ts). Each Cloudflare data center fills its own cache on demand. A local Node preview skips this layer. Only successful responses are stored.
+
+| Request              | Cache key within the site         | Browser  | Cloudflare |
+| -------------------- | --------------------------------- | -------- | ---------- |
+| `/api/releases`      | Full catalog or selected category | 1 minute | 5 minutes  |
+| `/api/releases/file` | Exact companion file path         | 1 hour   | 24 hours   |
+
+After a [catalog sync](BUILD.md#sync-the-release-catalog), deploy the new commit. The website reads the deployed catalog directly, while an API client can briefly see the previous version. The Worker checks file membership before looking up a cached preview. If a changelog or checksum is replaced at the same path, its cached content can persist until expiry. Prefer a new filename for a revised build.
 
 ## Projects and contributor tasks
 
