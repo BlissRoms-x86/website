@@ -40,7 +40,7 @@ export function SectionNav({ label, items }: SectionNavProps) {
       </p>
       <div
         ref={list}
-        className="relative flex gap-1 overflow-x-auto overscroll-x-contain max-nav:scrollbar-none max-nav:rounded-full max-nav:bg-surface/40 max-nav:p-1 max-nav:inset-ring max-nav:inset-ring-brand/10 max-nav:backdrop-blur-xl wide:max-h-[calc(100dvh-7rem)] wide:flex-col wide:overflow-x-hidden wide:overflow-y-auto"
+        className="relative flex scrollbar-none gap-1 overflow-x-auto overscroll-x-contain max-nav:rounded-full max-nav:bg-surface/40 max-nav:p-1 max-nav:inset-ring max-nav:inset-ring-brand/10 max-nav:backdrop-blur-xl wide:max-h-[calc(100dvh-7rem)] wide:flex-col wide:overflow-x-hidden wide:overflow-y-auto [&::-webkit-scrollbar]:hidden"
       >
         {items.map(({ id, label: title, shortLabel }) => (
           <ActionLink

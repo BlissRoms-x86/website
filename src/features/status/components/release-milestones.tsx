@@ -27,11 +27,11 @@ export function ReleaseMilestones() {
         </SectionHeading>
         <Filters options={labels} name="status" legend="Filter status" />
       </div>
-      <ol className="timeline pl-3 max-sm:pl-2 max-sm:[&_li:not(:last-child)]:pb-6">
+      <ol className="relative pl-3 before:absolute before:top-3.5 before:bottom-0 before:left-3 before:w-px before:bg-line max-sm:pl-2 max-sm:before:left-2 max-sm:[&_li:not(:last-child)]:pb-6">
         {milestones.map(({ state, title, body }) => (
           <li
             className={cn(
-              "relative border-l border-line pb-9 pl-9 before:absolute before:top-2 before:-left-1.75 before:size-3.25 before:rounded-full before:bg-current before:ring-5 before:ring-page last:pb-0 data-[state=done]:text-brand data-[state=open]:text-muted-foreground data-[state=open]:before:border-2 data-[state=open]:before:bg-page data-[state=working]:text-success max-sm:pl-6",
+              "relative pb-9 pl-9 before:absolute before:top-2 before:-left-1.5 before:size-3.25 before:rounded-full before:bg-current before:ring-5 before:ring-page last:pb-0 data-[state=done]:text-brand data-[state=open]:text-muted-foreground data-[state=open]:before:border-2 data-[state=open]:before:bg-page data-[state=working]:text-success max-sm:pl-6",
               filterClasses[state],
             )}
             key={title}

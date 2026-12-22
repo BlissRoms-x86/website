@@ -99,7 +99,7 @@ export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
       {entries.length ? (
         <div className="mt-6 grid grid-cols-1 wide:grid-cols-[24%_minmax(0,1fr)] wide:gap-[5%]">
           <SectionNav key={category} label="Release versions" items={links} />
-          <div className="min-w-0 wide:border-l wide:border-line wide:pl-9">
+          <div className="relative min-w-0 wide:pl-9 wide:before:absolute wide:before:top-13 wide:before:bottom-0 wide:before:left-0 wide:before:w-px wide:before:bg-line">
             {entries.map((release) => (
               <ReleaseEntry key={release.id} release={release} label={versionLabel(release)} />
             ))}
