@@ -1,0 +1,5000 @@
+{
+  "releases": [
+    {
+      "id": "iso-blissos16-16.9.7",
+      "category": "iso",
+      "series": "BlissOS16",
+      "version": "16.9.7",
+      "assets": [
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20241012.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20241012.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20241012.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20241011.iso",
+          "format": "iso",
+          "buildDate": "2024-10-11",
+          "modified": "2024-10-12",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20241011.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20241011.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20241011.iso",
+          "format": "iso",
+          "buildDate": "2024-10-11",
+          "modified": "2024-10-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20241011.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20241011.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-foss-20241011.iso",
+          "format": "iso",
+          "buildDate": "2024-10-11",
+          "modified": "2024-10-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/FOSS/Generic/Changelog-Bliss-v16.9.7-x86_64-OFFICIAL-foss-20241011.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-foss-20241011.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240912.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240912.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240912.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240912.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240911.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240911.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240911.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240911.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-12",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240911.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240911.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-foss-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/FOSS/Generic/Changelog-Bliss-v16.9.7-x86_64-OFFICIAL-foss-20240911.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-foss-20240911.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.7-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.7-x86_64-OFFICIAL-foss-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.7-x86_64-OFFICIAL-foss-20240910.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos16-16.9.6",
+      "category": "iso",
+      "series": "BlissOS16",
+      "version": "16.9.6",
+      "assets": [
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.6-x86_64-OFFICIAL-gapps-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.6-x86_64-OFFICIAL-gapps-20240603.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.6-x86_64-OFFICIAL-gapps-20240603.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.6-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.6-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/FOSS/Generic/Changelog-Bliss-v16.9.6-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.6-x86_64-OFFICIAL-foss-20240603.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.6-x86_64-OFFICIAL-gapps-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.6-x86_64-OFFICIAL-gapps-20240602.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.6-x86_64-OFFICIAL-gapps-20240602.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.6-x86_64-OFFICIAL-gapps-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.6-x86_64-OFFICIAL-gapps-20240602.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.6-x86_64-OFFICIAL-gapps-20240602.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissoszenith-16.9.6",
+      "category": "iso",
+      "series": "BlissOSZenith",
+      "version": "16.9.6",
+      "assets": [
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240715.iso",
+          "format": "iso",
+          "buildDate": "2024-07-15",
+          "modified": "2024-07-15",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240715.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240715.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240715.iso",
+          "format": "iso",
+          "buildDate": "2024-07-15",
+          "modified": "2024-07-15",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240715.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240715.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240629.iso",
+          "format": "iso",
+          "buildDate": "2024-06-29",
+          "modified": "2024-06-29",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240629.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240629.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240629.iso",
+          "format": "iso",
+          "buildDate": "2024-06-29",
+          "modified": "2024-06-29",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240629.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240629.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240619.iso",
+          "format": "iso",
+          "buildDate": "2024-06-19",
+          "modified": "2024-06-19",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240619.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240619.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240618.iso",
+          "format": "iso",
+          "buildDate": "2024-06-18",
+          "modified": "2024-06-19",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240618.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240618.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240615.iso",
+          "format": "iso",
+          "buildDate": "2024-06-15",
+          "modified": "2024-06-15",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240615.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240615.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240615.iso",
+          "format": "iso",
+          "buildDate": "2024-06-15",
+          "modified": "2024-06-15",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240615.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240615.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240604.iso",
+          "format": "iso",
+          "buildDate": "2024-06-04",
+          "modified": "2024-06-04",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240604.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-gapps-20240604.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240604.iso",
+          "format": "iso",
+          "buildDate": "2024-06-04",
+          "modified": "2024-06-04",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240604.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.6-x86_64-OFFICIAL-foss-20240604.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos16-16.9.5",
+      "category": "iso",
+      "series": "BlissOS16",
+      "version": "16.9.5",
+      "assets": [
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240529.iso",
+          "format": "iso",
+          "buildDate": "2024-05-29",
+          "modified": "2024-05-29",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240529.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240529.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240527.iso",
+          "format": "iso",
+          "buildDate": "2024-05-27",
+          "modified": "2024-05-27",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240527.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240527.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.5-x86_64-OFFICIAL-foss-20240526.iso",
+          "format": "iso",
+          "buildDate": "2024-05-26",
+          "modified": "2024-05-26",
+          "size": "245.8 MB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240526.iso",
+          "format": "iso",
+          "buildDate": "2024-05-26",
+          "modified": "2024-05-26",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240526.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.5-x86_64-OFFICIAL-foss-20240526.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos16-16.9.4",
+      "category": "iso",
+      "series": "BlissOS16",
+      "version": "16.9.4",
+      "assets": [
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240220.iso",
+          "format": "iso",
+          "buildDate": "2024-02-20",
+          "modified": "2024-02-20",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240220.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240220.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240220.iso",
+          "format": "iso",
+          "buildDate": "2024-02-20",
+          "modified": "2024-02-20",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240220.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240220.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso",
+          "format": "iso",
+          "buildDate": "2024-02-11",
+          "modified": "2024-02-11",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/FOSS/Generic/Changelog-Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240211.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240211.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-15",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/Gapps/Surface/Changelog-Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240115.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-gapps-20240115.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-15",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS16/FOSS/Surface/Changelog-Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240115.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Surface/Bliss-Surface-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-16",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/FOSS/Generic/Changelog-Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240115.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "2.3 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/Gapps/Go/Changelog-Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240114.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-gapps-20240114.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-15",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS16/Gapps/Generic/Changelog-Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240114.txt",
+          "checksums": [
+            "Official/BlissOS16/Gapps/Generic/Bliss-v16.9.4-x86_64-OFFICIAL-gapps-20240114.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS16/FOSS/Go/Changelog-Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240114.txt",
+          "checksums": [
+            "Official/BlissOS16/FOSS/Go/Bliss-Go-v16.9.4-x86_64-OFFICIAL-foss-20240114.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissoszenith-16.9.4",
+      "category": "iso",
+      "series": "BlissOSZenith",
+      "version": "16.9.4",
+      "assets": [
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240218.iso",
+          "format": "iso",
+          "buildDate": "2024-02-18",
+          "modified": "2024-02-18",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240218.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240218.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240218.iso",
+          "format": "iso",
+          "buildDate": "2024-02-18",
+          "modified": "2024-02-18",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240218.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240218.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240214.iso",
+          "format": "iso",
+          "buildDate": "2024-02-14",
+          "modified": "2024-02-14",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240214.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240214.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240213.iso",
+          "format": "iso",
+          "buildDate": "2024-02-13",
+          "modified": "2024-02-13",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240213.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240213.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240128.iso",
+          "format": "iso",
+          "buildDate": "2024-01-28",
+          "modified": "2024-01-28",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240128.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240128.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240128.iso",
+          "format": "iso",
+          "buildDate": "2024-01-28",
+          "modified": "2024-01-28",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240128.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240128.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240122.iso",
+          "format": "iso",
+          "buildDate": "2024-01-22",
+          "modified": "2024-01-22",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240122.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240122.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240121.iso",
+          "format": "iso",
+          "buildDate": "2024-01-21",
+          "modified": "2024-01-21",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240121.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240121.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-15",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/Gapps/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240115.txt",
+          "checksums": [
+            "Official/BlissOSZenith/Gapps/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-gapps-20240115.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-15",
+          "size": "2.2 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOSZenith/FOSS/Generic/Changelog-Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240115.txt",
+          "checksums": [
+            "Official/BlissOSZenith/FOSS/Generic/Bliss-Zenith-v16.9.4-x86_64-OFFICIAL-foss-20240115.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos15-15.9.2",
+      "category": "iso",
+      "series": "BlissOS15",
+      "version": "15.9.2",
+      "assets": [
+        {
+          "path": "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/Gapps/Surface/Changelog-Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20241012.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/Gapps/Go/Changelog-Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20241012.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20241012.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/FOSS/Surface/Changelog-Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20241012.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/FOSS/Go/Changelog-Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20241012.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20241012.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20241011.iso",
+          "format": "iso",
+          "buildDate": "2024-10-11",
+          "modified": "2024-10-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-foss-20241011.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20241011.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240913.iso",
+          "format": "iso",
+          "buildDate": "2024-09-13",
+          "modified": "2024-09-13",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/FOSS/Surface/Changelog-Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240913.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240913.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240912.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240912.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/FOSS/Go/Changelog-Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240912.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240912.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240912.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240912.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/Gapps/Surface/Changelog-Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/Gapps/Go/Changelog-Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-gapps-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/FOSS/Surface/Changelog-Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/FOSS/Go/Changelog-Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.2-x86_64-OFFICIAL-foss-20240910.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos15-15.9.1",
+      "category": "iso",
+      "series": "BlissOS15",
+      "version": "15.9.1",
+      "assets": [
+        {
+          "path": "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.1-x86_64-OFFICIAL-gapps-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/Gapps/Go/Changelog-Bliss-Go-v15.9.1-x86_64-OFFICIAL-gapps-20240603.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9.1-x86_64-OFFICIAL-gapps-20240603.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-gapps-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/Gapps/Surface/Changelog-Bliss-Surface-v15.9.1-x86_64-OFFICIAL-gapps-20240602.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-gapps-20240602.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.1-x86_64-OFFICIAL-gapps-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-02",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.9.1-x86_64-OFFICIAL-gapps-20240602.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.9.1-x86_64-OFFICIAL-gapps-20240602.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/FOSS/Surface/Changelog-Bliss-Surface-v15.9.1-x86_64-OFFICIAL-foss-20240602.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/FOSS/Go/Changelog-Bliss-Go-v15.9.1-x86_64-OFFICIAL-foss-20240602.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso",
+          "format": "iso",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-02",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.9.1-x86_64-OFFICIAL-foss-20240602.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.9.1-x86_64-OFFICIAL-foss-20240602.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos15-15.9",
+      "category": "iso",
+      "series": "BlissOS15",
+      "version": "15.9",
+      "assets": [
+        {
+          "path": "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9-x86_64-OFFICIAL-foss-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/FOSS/Go/Changelog-Bliss-Go-v15.9-x86_64-OFFICIAL-foss-20240116.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Go/Bliss-Go-v15.9-x86_64-OFFICIAL-foss-20240116.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9-x86_64-OFFICIAL-gapps-20240115.iso",
+          "format": "iso",
+          "buildDate": "2024-01-15",
+          "modified": "2024-01-16",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS15/Gapps/Go/Changelog-Bliss-Go-v15.9-x86_64-OFFICIAL-gapps-20240115.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Go/Bliss-Go-v15.9-x86_64-OFFICIAL-gapps-20240115.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9-x86_64-OFFICIAL-gapps-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/Gapps/Surface/Changelog-Bliss-Surface-v15.9-x86_64-OFFICIAL-gapps-20240114.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9-x86_64-OFFICIAL-gapps-20240114.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.9-x86_64-OFFICIAL-gapps-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.9-x86_64-OFFICIAL-gapps-20240114.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.9-x86_64-OFFICIAL-gapps-20240114.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9-x86_64-OFFICIAL-foss-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS15/FOSS/Surface/Changelog-Bliss-Surface-v15.9-x86_64-OFFICIAL-foss-20240114.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Surface/Bliss-Surface-v15.9-x86_64-OFFICIAL-foss-20240114.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.9-x86_64-OFFICIAL-foss-20240114.iso",
+          "format": "iso",
+          "buildDate": "2024-01-14",
+          "modified": "2024-01-14",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.9-x86_64-OFFICIAL-foss-20240114.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.9-x86_64-OFFICIAL-foss-20240114.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos15-15.8.6",
+      "category": "iso",
+      "series": "BlissOS15",
+      "version": "15.8.6",
+      "assets": [
+        {
+          "path": "Official/BlissOS15/Gapps/Generic/Bliss-v15.8.6-x86_64-OFFICIAL-gapps-20230703.iso",
+          "format": "iso",
+          "buildDate": "2023-07-03",
+          "modified": "2023-07-03",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/Gapps/Generic/Changelog-Bliss-v15.8.6-x86_64-OFFICIAL-gapps-20230703.txt",
+          "checksums": [
+            "Official/BlissOS15/Gapps/Generic/Bliss-v15.8.6-x86_64-OFFICIAL-gapps-20230703.iso.sha256"
+          ]
+        },
+        {
+          "path": "Official/BlissOS15/FOSS/Generic/Bliss-v15.8.6-x86_64-OFFICIAL-foss-20230703.iso",
+          "format": "iso",
+          "buildDate": "2023-07-03",
+          "modified": "2023-07-03",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS15/FOSS/Generic/Changelog-Bliss-v15.8.6-x86_64-OFFICIAL-foss-20230703.txt",
+          "checksums": [
+            "Official/BlissOS15/FOSS/Generic/Bliss-v15.8.6-x86_64-OFFICIAL-foss-20230703.iso.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos14-14.10.3",
+      "category": "iso",
+      "series": "BlissOS14",
+      "version": "14.10.3",
+      "assets": [
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20241013.iso",
+          "format": "iso",
+          "buildDate": "2024-10-13",
+          "modified": "2024-10-13",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20241013.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20241013.iso",
+          "format": "iso",
+          "buildDate": "2024-10-13",
+          "modified": "2024-10-13",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20241013.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-13",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20241012.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-13",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20241012.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-13",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20241012.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-foss-20241012.iso",
+          "format": "iso",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-foss-20241012.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240916.iso",
+          "format": "iso",
+          "buildDate": "2024-09-16",
+          "modified": "2024-09-16",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240916.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240916.iso",
+          "format": "iso",
+          "buildDate": "2024-09-16",
+          "modified": "2024-09-17",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240916.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240915.iso",
+          "format": "iso",
+          "buildDate": "2024-09-15",
+          "modified": "2024-09-15",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240915.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240914.iso",
+          "format": "iso",
+          "buildDate": "2024-09-14",
+          "modified": "2024-09-14",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240914.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240914.iso",
+          "format": "iso",
+          "buildDate": "2024-09-14",
+          "modified": "2024-09-14",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240914.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240912.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240912.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240912.iso",
+          "format": "iso",
+          "buildDate": "2024-09-12",
+          "modified": "2024-09-12",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240912.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-foss-20240911.iso",
+          "format": "iso",
+          "buildDate": "2024-09-11",
+          "modified": "2024-09-11",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-foss-20240911.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-opengapps-20240910.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20240910.iso",
+          "format": "iso",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.3-x86_64-OFFICIAL-foss-20240910.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20240909.iso",
+          "format": "iso",
+          "buildDate": "2024-09-09",
+          "modified": "2024-09-10",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-opengapps-20240909.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240909.iso",
+          "format": "iso",
+          "buildDate": "2024-09-09",
+          "modified": "2024-09-10",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-opengapps-20240909.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240909.iso",
+          "format": "iso",
+          "buildDate": "2024-09-09",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.3-x86_64-OFFICIAL-foss-20240909.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.3-x86_64-OFFICIAL-foss-20240909.iso",
+          "format": "iso",
+          "buildDate": "2024-09-09",
+          "modified": "2024-09-10",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.3-x86_64-OFFICIAL-foss-20240909.txt",
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos14-14.10.2",
+      "category": "iso",
+      "series": "BlissOS14",
+      "version": "14.10.2",
+      "assets": [
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.1 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.2-x86_64-OFFICIAL-opengapps-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.2-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.2-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.2-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.2-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.2-x86_64-OFFICIAL-foss-20240603.iso",
+          "format": "iso",
+          "buildDate": "2024-06-03",
+          "modified": "2024-06-03",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.2-x86_64-OFFICIAL-foss-20240603.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.2-x86_64-OFFICIAL-foss-20240529.iso",
+          "format": "iso",
+          "buildDate": "2024-05-29",
+          "modified": "2024-05-29",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.2-x86_64-OFFICIAL-foss-20240529.txt",
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos14-14.10.1",
+      "category": "iso",
+      "series": "BlissOS14",
+      "version": "14.10.1",
+      "assets": [
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.1-x86_64-OFFICIAL-opengapps-20240226.iso",
+          "format": "iso",
+          "buildDate": "2024-02-26",
+          "modified": "2024-02-26",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.1-x86_64-OFFICIAL-opengapps-20240226.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.1-x86_64-OFFICIAL-opengapps-20240220.iso",
+          "format": "iso",
+          "buildDate": "2024-02-20",
+          "modified": "2024-02-21",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.1-x86_64-OFFICIAL-opengapps-20240220.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.1-x86_64-OFFICIAL-foss-20240220.iso",
+          "format": "iso",
+          "buildDate": "2024-02-20",
+          "modified": "2024-02-21",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.1-x86_64-OFFICIAL-foss-20240220.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.1-x86_64-OFFICIAL-foss-20240220.iso",
+          "format": "iso",
+          "buildDate": "2024-02-20",
+          "modified": "2024-02-20",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.1-x86_64-OFFICIAL-foss-20240220.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/OpenGApps/Surface/Changelog-Bliss-Surface-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.txt",
+          "checksums": [
+            "Official/BlissOS14/OpenGApps/Surface/Bliss-Surface-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.sha"
+          ]
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/OpenGApps/Go/Changelog-Bliss-Go-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.txt",
+          "checksums": [
+            "Official/BlissOS14/OpenGApps/Go/Bliss-Go-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.sha"
+          ]
+        },
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "2.0 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10.1-x86_64-OFFICIAL-opengapps-20240116.txt",
+          "checksums": []
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.1-x86_64-OFFICIAL-foss-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Surface",
+          "changelog": "Official/BlissOS14/FOSS/Surface/Changelog-Bliss-Surface-v14.10.1-x86_64-OFFICIAL-foss-20240116.txt",
+          "checksums": [
+            "Official/BlissOS14/FOSS/Surface/Bliss-Surface-v14.10.1-x86_64-OFFICIAL-foss-20240116.sha"
+          ]
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.1-x86_64-OFFICIAL-foss-20240116.iso",
+          "format": "iso",
+          "buildDate": "2024-01-16",
+          "modified": "2024-01-16",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Go",
+          "changelog": "Official/BlissOS14/FOSS/Go/Changelog-Bliss-Go-v14.10.1-x86_64-OFFICIAL-foss-20240116.txt",
+          "checksums": [
+            "Official/BlissOS14/FOSS/Go/Bliss-Go-v14.10.1-x86_64-OFFICIAL-foss-20240116.sha"
+          ]
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.1-x86_64-OFFICIAL-foss-20240113.iso",
+          "format": "iso",
+          "buildDate": "2024-01-13",
+          "modified": "2024-01-14",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10.1-x86_64-OFFICIAL-foss-20240113.txt",
+          "checksums": [
+            "Official/BlissOS14/FOSS/Generic/Bliss-v14.10.1-x86_64-OFFICIAL-foss-20240113.sha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-blissos14-14.10",
+      "category": "iso",
+      "series": "BlissOS14",
+      "version": "14.10",
+      "assets": [
+        {
+          "path": "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10-x86_64-OFFICIAL-opengapps-20230704.iso",
+          "format": "iso",
+          "buildDate": "2023-07-04",
+          "modified": "2023-07-04",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "OpenGApps",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/OpenGApps/Generic/Changelog-Bliss-v14.10-x86_64-OFFICIAL-opengapps-20230704.txt",
+          "checksums": [
+            "Official/BlissOS14/OpenGApps/Generic/Bliss-v14.10-x86_64-OFFICIAL-opengapps-20230704.sha"
+          ]
+        },
+        {
+          "path": "Official/BlissOS14/FOSS/Generic/Bliss-v14.10-x86_64-OFFICIAL-foss-20230704.iso",
+          "format": "iso",
+          "buildDate": "2023-07-04",
+          "modified": "2023-07-04",
+          "size": "1.9 GB",
+          "architecture": "x86_64",
+          "edition": "FOSS",
+          "target": "Generic",
+          "changelog": "Official/BlissOS14/FOSS/Generic/Changelog-Bliss-v14.10-x86_64-OFFICIAL-foss-20230704.txt",
+          "checksums": [
+            "Official/BlissOS14/FOSS/Generic/Bliss-v14.10-x86_64-OFFICIAL-foss-20230704.sha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ota-desktopalpha-20.2",
+      "category": "ota",
+      "series": "desktopalpha",
+      "version": "20.2",
+      "assets": [
+        {
+          "path": "OTA/desktopalpha/x86_64_tablet/vanilla/BlissOS-v20.2-x86_64_tablet-OFFICIAL-vanilla-DesktopAlpha-2026120418.zip",
+          "format": "zip",
+          "buildDate": "2026-12-04",
+          "modified": "2026-12-04",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "Vanilla",
+          "target": "x86_64_tablet",
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "OTA/desktopalpha/x86_64_tablet/vanilla/BlissOS-v20.2-x86_64_tablet-OFFICIAL-vanilla-DesktopAlpha-20261204.zip",
+          "format": "zip",
+          "buildDate": "2026-12-04",
+          "modified": "2026-12-04",
+          "size": "2.4 GB",
+          "architecture": "x86_64",
+          "edition": "Vanilla",
+          "target": "x86_64_tablet",
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "ota-blissos15-15.9.2",
+      "category": "ota",
+      "series": "BlissOS15",
+      "version": "15.9.2",
+      "assets": [
+        {
+          "path": "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20241012.zip",
+          "format": "zip",
+          "buildDate": "2024-10-12",
+          "modified": "2024-10-12",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": null,
+          "checksums": [
+            "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20241012.zip.sha256"
+          ]
+        },
+        {
+          "path": "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20240910.zip",
+          "format": "zip",
+          "buildDate": "2024-09-10",
+          "modified": "2024-09-11",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": null,
+          "checksums": [
+            "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.2-x86_64-OFFICIAL-gapps-20240910.zip.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ota-blissos15-15.9.1",
+      "category": "ota",
+      "series": "BlissOS15",
+      "version": "15.9.1",
+      "assets": [
+        {
+          "path": "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-gapps-20240602.zip",
+          "format": "zip",
+          "buildDate": "2024-06-02",
+          "modified": "2024-06-03",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": "GApps",
+          "target": "Surface",
+          "changelog": null,
+          "checksums": [
+            "OTA/BlissOS15/Gapps/Surface/Bliss-Surface-v15.9.1-x86_64-OFFICIAL-gapps-20240602.zip.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.14",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.14",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/11.14/Bliss-v11.14--OFFICIAL-20210508-1013_x86_64_k-k4.19.122-ax86-ga-rmi_m-20.1.10_pie-x86_dgc-p9.0-11.13_ld-p9.0-x86_dg-_dh-blueprint_pie-x86_w45_2020_mg-p9.0-x86.iso",
+          "format": "iso",
+          "buildDate": "2021-05-08",
+          "modified": "2021-05-09",
+          "size": "1.6 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": [
+            "Official/Archive/bleeding_edge/Generic builds - Pie/11.14/Bliss-v11.14--OFFICIAL-20210508-1013_x86_64_k-k4.19.122-ax86-ga-rmi_m-20.1.10_pie-x86_dgc-p9.0-11.13_ld-p9.0-x86_dg-_dh-blueprint_pie-x86_w45_2020_mg-p9.0-x86.sha"
+          ]
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/11.14/Bliss-v11.14--OFFICIAL-20210507-2246_x86_64_k-google-5.10.32-lts-pledge-xanmod_m-20.1.10_pie-x86_dgc-p9.0-11.13_ld-p9.0-x86_dg-_dh-blueprint_pie-x86_w45_2020_mg-p9.0-x86.iso",
+          "format": "iso",
+          "buildDate": "2021-05-07",
+          "modified": "2021-05-09",
+          "size": "1.6 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": [
+            "Official/Archive/bleeding_edge/Generic builds - Pie/11.14/Bliss-v11.14--OFFICIAL-20210507-2246_x86_64_k-google-5.10.32-lts-pledge-xanmod_m-20.1.10_pie-x86_dgc-p9.0-11.13_ld-p9.0-x86_dg-_dh-blueprint_pie-x86_w45_2020_mg-p9.0-x86.sha"
+          ]
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/11.14/Bliss-v11.14--OFFICIAL-20210422-1557_x86_64_k-k4.19.122-ax86-ga-rmi_m-20.1.0-llvm90_dgc-p9.0-11.13_foss_intelhd.iso",
+          "format": "iso",
+          "buildDate": "2021-04-22",
+          "modified": "2021-05-02",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.13",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.13",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/11.13/Bliss-v11.13--OFFICIAL-20201113-1525_x86_64_k-k4.19.122-ax86-ga-rmi_m-20.1.0-llvm90_dgc-t3_gms_intelhd.iso",
+          "format": "iso",
+          "buildDate": "2020-11-13",
+          "modified": "2020-11-14",
+          "size": "1.7 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.12",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.12",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.12--OFFICIAL-20201107-2035_x86_64_k-k4.19.122-ax86-ga-rmi_m-p9.0-x86_dgc-t3_foss_intelhd.iso",
+          "format": "iso",
+          "buildDate": "2020-11-07",
+          "modified": "2020-11-14",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.12--OFFICIAL-20200925-0851_x86_64_k-k4.19.122-ax86-ga-rmi_m-p9.0-x86_dgc-p9.0-x86-crhd_gms.iso",
+          "format": "iso",
+          "buildDate": "2020-09-25",
+          "modified": "2020-10-07",
+          "size": "1.8 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.11",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.11",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.11--OFFICIAL-20200803-1959_x86_64_k-k4.19.122-ax86-ga-rmi_m-p9.0-x86_dgc-p9.0-ax86-houdini_ax86gms.iso",
+          "format": "iso",
+          "buildDate": "2020-08-03",
+          "modified": "2020-08-05",
+          "size": "1.6 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.11--OFFICIAL-20200624-2026_x86_64_k-k4.19.122-ax86-ga-rmi_m-p9.0-x86_dgc-p9.0-03.15.20_ld-p9.0-x86_dg-p9.0-x86_dh-p9.0-x86_mg-p9.0-x86.iso",
+          "format": "iso",
+          "buildDate": "2020-06-24",
+          "modified": "2020-07-01",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.10",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.10",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.10--OFFICIAL-20200411-1427_x86_64_k-k4.9.214-ax86-p_m-18.3.5-llvm80_ld-pie-x86_dg-pie-x86_dh-pie-x86.iso",
+          "format": "iso",
+          "buildDate": "2020-04-11",
+          "modified": "2020-04-14",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.10--OFFICIAL-20200314-1552_x86_64_k-k4.9.214-ax86-p_m-18.3.5-llvm80_ld-pie-x86_dg-pie-x86_dh-pie-x86.iso",
+          "format": "iso",
+          "buildDate": "2020-03-14",
+          "modified": "2020-03-15",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.10--OFFICIAL-20200313-2318_x86_64_k-k4.9.214-ax86-p_m-18.3.5-llvm80_ld-pie-x86_dg-pie-x86_dh-pie-x86.iso",
+          "format": "iso",
+          "buildDate": "2020-03-13",
+          "modified": "2020-03-14",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.10--OFFICIAL-20191215-1101_x86_64_k-k4.19.24-ax86-ipts2_m-18.3.5-pie-x86-llvm80_ld-2.4.99-ma-p_dg-pie-x86_dh-undefined_gms.iso",
+          "format": "iso",
+          "buildDate": "2019-12-15",
+          "modified": "2019-12-15",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.10--OFFICIAL-20191214-2253_x86_64_k-k4.19.50-ax86-ga_m-18.3.5-pie-x86-llvm80_ld-2.4.99-ma-p_dg-pie-x86_dh-undefined_gms.iso",
+          "format": "iso",
+          "buildDate": "2019-12-14",
+          "modified": "2019-12-15",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.10--OFFICIAL-20191214-1647_x86_64_k-k4.19.50-ax86-ga_m-18.3.5-pie-x86-llvm80_ld-2.4.99-ma-p_dg-pie-x86_dh-undefined_foss.iso",
+          "format": "iso",
+          "buildDate": "2019-12-14",
+          "modified": "2019-12-15",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-OS-v11.10--OFFICIAL-20190901-1611_x86_64_k-k4.19.50-ax86-ga_m-18.3.5-pie-x86-llvm80_ld-2.4.99-ma-p_dg-pie-x86_dh-pie-x86-rt-vulkan.iso",
+          "format": "iso",
+          "buildDate": "2019-09-01",
+          "modified": "2019-09-02",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.9",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.9",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Experimental - 32 bit (x86) builds - Pie/Bliss-v11.9--OFFICIAL-20190801-1319_x86_k-k4.9.153_m-18.3.5-pie-x86-llvm80_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-08-01",
+          "modified": "2019-08-10",
+          "size": "1.4 GB",
+          "architecture": "x86",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.9--OFFICIAL-20190526-1326_x86_64_k-k4.19.32-ax86-ga_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-05-26",
+          "modified": "2019-05-27",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.9--OFFICIAL-20190526-1104_x86_64_k-k4.19.32-ax86-ga_m-18.3.5-pie-x86-llvm80_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-05-26",
+          "modified": "2019-05-27",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.9--OFFICIAL-20190525-2025_x86_64_k-k4.9.153_m-18.3.5-pie-x86-llvm80_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-05-25",
+          "modified": "2019-05-27",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.8",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.8",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.8--OFFICIAL-20190421-1341_x86_64_k-k4.19.32-ax86-ga_m-19.0.0_ax86-p_f-dev-kernel.org_gms.iso",
+          "format": "iso",
+          "buildDate": "2019-04-21",
+          "modified": "2019-04-23",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.8--OFFICIAL-20190420-2101_x86_64_k-k4.9.153_m-19.0.0_ax86-p_f-dev-kernel.org_gms.iso",
+          "format": "iso",
+          "buildDate": "2019-04-20",
+          "modified": "2019-04-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.8--OFFICIAL-20190420-1316_x86_64_k-k4.9.153_m-18.3.5-pie-x86-llvm80_f-dev-kernel.org_gms.iso",
+          "format": "iso",
+          "buildDate": "2019-04-20",
+          "modified": "2019-04-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.7",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.7",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.7--OFFICIAL-20190403-2316_x86_64_k-k4.19.32-ax86-ga_m-p9.0_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-04-03",
+          "modified": "2019-04-04",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.7--OFFICIAL-20190403-2153_x86_64_k-k4.9.153_m-p9.0_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-04-03",
+          "modified": "2019-04-04",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.6",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.6",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k4.19.24-ax86-cali_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-25",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k4.9.153-ipts_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-25",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k5.0.4-ma_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k5.0.4_si_next-ma_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-25",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k4.19.31-ax86_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k4.19.24-ax86_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.6--OFFICIAL-20190323_x86_64_k-k4.9.153_m-19.0.0_ax86-p_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-23",
+          "modified": "2019-03-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.5",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.5",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.5--OFFICIAL-20190310-1418_x86_64_k-kernel-4.9-IPTS_m-19.0.0_ax86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-10",
+          "modified": "2019-03-10",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.5--OFFICIAL-20190310-1056_x86_64_k-k4.19.24-ax86_m-19.0.0_ax86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-10",
+          "modified": "2019-03-10",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.5--OFFICIAL-20190309-1936_x86_64_k-kernel-4.9_m-19.0.0_ax86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-03-09",
+          "modified": "2019-03-10",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.5-PC_RC1--OFFICIAL-20190223-1458_x86_64_k-k4.19.24-ax86-cali_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-02-23",
+          "modified": "2019-02-24",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.5-PC_RC1--OFFICIAL-20190223-1446_x86_64_k-k4.19.24-ax86-ipts2_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-02-23",
+          "modified": "2019-02-24",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.5-PC_RC1--OFFICIAL-20190223-0049_x86_64_k-kernel-4.9-IPTS_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-02-23",
+          "modified": "2019-02-24",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.5-PC_RC1--OFFICIAL-20190223-0953_x86_64_k-k4.19.24-ax86_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-02-23",
+          "modified": "2019-02-24",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.5-PC_RC1--OFFICIAL-20190204-1853_x86_64_k-kernel-5.0rc5_m-18.3.2_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-02-04",
+          "modified": "2019-02-05",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.4",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.4",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.4-Stable--OFFICIAL-20190129-1837_x86_64_k-k4.19.18-ax86-ipts_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-29",
+          "modified": "2019-01-30",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20190126-1105_x86_64_k-k4.20-ma-gal-jd_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-26",
+          "modified": "2019-01-26",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20190119-2227_x86_64_k-kernel-4.19_m-18.3.1_pie-x86_f-dev-kernel.org_drmfb_gbm.iso",
+          "format": "iso",
+          "buildDate": "2019-01-19",
+          "modified": "2019-01-22",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20190114-2009_x86_64_k-k5.0rc2-ma-jd_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-14",
+          "modified": "2019-01-17",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20190114-1034_x86_64_k-kernel-5.0rc2_si_next_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-14",
+          "modified": "2019-01-17",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.4-Stable--OFFICIAL-20190113-2024_x86_64_k-kernel-4.9-IPTS_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-13",
+          "modified": "2019-01-17",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20190112-1159_x86_64_k-kernel-4.9_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2019-01-12",
+          "modified": "2019-01-17",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20181228-0938_x86_64_k-k4.20-gal_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-12-28",
+          "modified": "2018-12-28",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.4-Stable--OFFICIAL-20181224-1453_x86_64_k-k4.18-ax86-ipts_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-12-24",
+          "modified": "2018-12-25",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20181224-2048_x86_64_k-k4.18-ax86_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-12-24",
+          "modified": "2018-12-25",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.4-Stable--OFFICIAL-20181223-2005_x86_64_k-kernel-4.19_m-18.3.1_pie-x86_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-12-23",
+          "modified": "2018-12-25",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-11.1",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "11.1",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.1-Beta--OFFICIAL-20181105-1906_x86_64_k-kernel-4.9_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-11-05",
+          "modified": "2018-11-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.1-Beta--OFFICIAL-20181104-1528_x86_64_k-kernel-4.9-IPTS_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-11-04",
+          "modified": "2018-11-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.1-Beta--OFFICIAL-20181101-2243_x86_64_k-kernel-4.18_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-11-01",
+          "modified": "2018-11-29",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.1-Beta--OFFICIAL-20181101-2243_x86_64_k-kernel-4.9_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-11-01",
+          "modified": "2018-11-29",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Surface IPTS builds - Pie/Bliss-v11.1-Beta--OFFICIAL-20181028-1108_x86_64_k-kernel-4.9-IPTS_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-10-28",
+          "modified": "2018-10-28",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.1-Beta--OFFICIAL-20181028-0120_x86_64_k-kernel-4.9_m-m18.3.0-devel_w40_LLVM70_f-dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-10-28",
+          "modified": "2018-10-28",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/Generic builds - Pie/archived/Bliss-v11.1-Beta-x86_64-OFFICIAL-20181018-1457_kernel-4.9_m18.3.0-devel_w40_LLVM70_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-10-18",
+          "modified": "2018-10-21",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-10.1",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "10.1",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180803-1436_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-08-03",
+          "modified": "2018-08-13",
+          "size": "1.5 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180727-2157_k4.15.18_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-07-27",
+          "modified": "2018-08-13",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180716-1838_k4.15.18-ipts_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-07-16",
+          "modified": "2018-07-24",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180619-2059_k4.16.14-bliss-ipts-ga_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-06-19",
+          "modified": "2018-06-21",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180608-1825_k4.16.13-ipts-blissified-ath-crt_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-06-08",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180608-1325_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-06-08",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180603-1620_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_sl.iso",
+          "format": "iso",
+          "buildDate": "2018-06-03",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180603-1422_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_ipts_v103.iso",
+          "format": "iso",
+          "buildDate": "2018-06-03",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180603-1218_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_sb_2_15.iso",
+          "format": "iso",
+          "buildDate": "2018-06-03",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180602-2224_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_sb_2_13.iso",
+          "format": "iso",
+          "buildDate": "2018-06-02",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180602-2022_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_sp_2017.iso",
+          "format": "iso",
+          "buildDate": "2018-06-02",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180602-1820_k4.16.8-ipts-blissified-ath_18.1.0-devel_w14_sp4.iso",
+          "format": "iso",
+          "buildDate": "2018-06-02",
+          "modified": "2018-06-09",
+          "size": "1.3 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180530-2057_k4.16.8-ipts-blissified-ath_18.1.0-devel_w12_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-05-30",
+          "modified": "2018-06-02",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86-OFFICIAL-20180528-2212_k4.16.8-ipts-blissified-ath_18.1.0-devel_w12_dev-kernel.org.iso",
+          "format": "iso",
+          "buildDate": "2018-05-28",
+          "modified": "2018-06-02",
+          "size": "1.0 GB",
+          "architecture": "x86",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180317-1639_k4.15-sb-ga-jwd_m18.1.0-devel_w09_surface-pro-4.iso",
+          "format": "iso",
+          "buildDate": "2018-03-17",
+          "modified": "2018-03-17",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180317-1253_k4.15-sb-ga-jwd_m18.1.0-devel_w09_surface-book-2-15.iso",
+          "format": "iso",
+          "buildDate": "2018-03-17",
+          "modified": "2018-03-17",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180316-2333_k4.15-sb-ga-jwd_m18.1.0-devel_w09_surface-2017.iso",
+          "format": "iso",
+          "buildDate": "2018-03-16",
+          "modified": "2018-03-17",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180315-0728_k4.15-sb-ga-jwd_m18.1.0-devel_w09_surfacebook-2-13.iso",
+          "format": "iso",
+          "buildDate": "2018-03-15",
+          "modified": "2018-03-17",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.1-Beta-android_x86_64-OFFICIAL-20180314-2314_k4.15-sb-ga-jwd_m18.1.0-devel_w09_surfacebook.iso",
+          "format": "iso",
+          "buildDate": "2018-03-14",
+          "modified": "2018-03-17",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-nightly-10.1",
+      "category": "legacy",
+      "series": "nightly",
+      "version": "10.1",
+      "assets": [
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180808-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-08",
+          "modified": "2018-08-07",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180807-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-07",
+          "modified": "2018-08-06",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180806-0023_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-06",
+          "modified": "2018-08-05",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180805-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-05",
+          "modified": "2018-08-04",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180804-0051_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-04",
+          "modified": "2018-08-03",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180803-0139_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-03",
+          "modified": "2018-08-02",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180802-0040_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-02",
+          "modified": "2018-08-01",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180801-0108_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-08-01",
+          "modified": "2018-07-31",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180731-0051_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-31",
+          "modified": "2018-07-30",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180730-0046_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-30",
+          "modified": "2018-07-29",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180729-0218_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-29",
+          "modified": "2018-07-28",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180728-0144_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-28",
+          "modified": "2018-07-27",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180727-0023_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-27",
+          "modified": "2018-07-26",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180726-0023_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-26",
+          "modified": "2018-07-25",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180725-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-25",
+          "modified": "2018-07-24",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180724-0023_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-24",
+          "modified": "2018-07-23",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180723-0147_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-23",
+          "modified": "2018-07-22",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180722-0113_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-22",
+          "modified": "2018-07-21",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180721-0024_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-21",
+          "modified": "2018-07-20",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180720-0033_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-20",
+          "modified": "2018-07-19",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180719-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-19",
+          "modified": "2018-07-18",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180718-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-18",
+          "modified": "2018-07-17",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180717-0101_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-17",
+          "modified": "2018-07-16",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180716-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-16",
+          "modified": "2018-07-15",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180715-0104_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-15",
+          "modified": "2018-07-14",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180714-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-14",
+          "modified": "2018-07-13",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180713-0052_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-13",
+          "modified": "2018-07-12",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180712-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-12",
+          "modified": "2018-07-11",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180711-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-11",
+          "modified": "2018-07-10",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180710-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-10",
+          "modified": "2018-07-09",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180709-0121_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-09",
+          "modified": "2018-07-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180708-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-08",
+          "modified": "2018-07-07",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180707-0027_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-07",
+          "modified": "2018-07-06",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180706-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-06",
+          "modified": "2018-07-05",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180705-0151_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-05",
+          "modified": "2018-07-04",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180704-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-04",
+          "modified": "2018-07-03",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180703-0023_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-03",
+          "modified": "2018-07-02",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180702-0150_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-02",
+          "modified": "2018-07-01",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180701-0155_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-07-01",
+          "modified": "2018-06-30",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180630-0305_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-30",
+          "modified": "2018-06-29",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180629-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-29",
+          "modified": "2018-06-28",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180627-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-27",
+          "modified": "2018-06-26",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180626-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-26",
+          "modified": "2018-06-25",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180625-0132_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-25",
+          "modified": "2018-06-24",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180624-0021_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-24",
+          "modified": "2018-06-23",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180623-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-23",
+          "modified": "2018-06-22",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180622-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-22",
+          "modified": "2018-06-21",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180621-0220_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-21",
+          "modified": "2018-06-20",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180620-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-20",
+          "modified": "2018-06-19",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180619-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-19",
+          "modified": "2018-06-18",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180618-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-18",
+          "modified": "2018-06-17",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180617-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-17",
+          "modified": "2018-06-16",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180616-0101_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-16",
+          "modified": "2018-06-15",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180615-0253_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-15",
+          "modified": "2018-06-14",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180614-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-14",
+          "modified": "2018-06-13",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180613-0123_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-13",
+          "modified": "2018-06-12",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180612-0129_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-12",
+          "modified": "2018-06-11",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180611-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-11",
+          "modified": "2018-06-10",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180610-0037_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-10",
+          "modified": "2018-06-09",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180609-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-09",
+          "modified": "2018-06-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180608-0022_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-08",
+          "modified": "2018-06-07",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180607-0108_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-07",
+          "modified": "2018-06-06",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180606-0129_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-06",
+          "modified": "2018-06-05",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180605-0054_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-05",
+          "modified": "2018-06-04",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180604-0110_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-04",
+          "modified": "2018-06-03",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180603-0030_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-03",
+          "modified": "2018-06-02",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180602-0905_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-02",
+          "modified": "2018-06-02",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180601-0030_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-06-01",
+          "modified": "2018-05-31",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180531-0221_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-31",
+          "modified": "2018-05-30",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180530-0101_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-30",
+          "modified": "2018-05-29",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180529-0028_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-29",
+          "modified": "2018-05-28",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180528-0038_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-28",
+          "modified": "2018-05-27",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180527-0101_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-27",
+          "modified": "2018-05-26",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180526-0030_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-26",
+          "modified": "2018-05-25",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180525-0149_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-25",
+          "modified": "2018-05-24",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180524-0119_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-24",
+          "modified": "2018-05-23",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180523-0105_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-23",
+          "modified": "2018-05-22",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180522-0028_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-22",
+          "modified": "2018-05-21",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180521-0028_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-21",
+          "modified": "2018-05-20",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180520-0151_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-20",
+          "modified": "2018-05-19",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180519-0132_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-19",
+          "modified": "2018-05-18",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180518-0115_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-18",
+          "modified": "2018-05-17",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180517-0219_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-17",
+          "modified": "2018-05-16",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180516-0136_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-16",
+          "modified": "2018-05-15",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180515-0209_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-15",
+          "modified": "2018-05-14",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180514-2118_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-14",
+          "modified": "2018-05-14",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180513-0057_k4.16.5-blissified.iso",
+          "format": "iso",
+          "buildDate": "2018-05-13",
+          "modified": "2018-05-12",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180512-0037.iso",
+          "format": "iso",
+          "buildDate": "2018-05-12",
+          "modified": "2018-05-11",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180511-0121.iso",
+          "format": "iso",
+          "buildDate": "2018-05-11",
+          "modified": "2018-05-10",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180510-0100.iso",
+          "format": "iso",
+          "buildDate": "2018-05-10",
+          "modified": "2018-05-09",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180509-0258.iso",
+          "format": "iso",
+          "buildDate": "2018-05-09",
+          "modified": "2018-05-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180508-0833.iso",
+          "format": "iso",
+          "buildDate": "2018-05-08",
+          "modified": "2018-05-08",
+          "size": "1.1 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180429-0023.iso",
+          "format": "iso",
+          "buildDate": "2018-04-29",
+          "modified": "2018-04-28",
+          "size": "895.5 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180428-0020.iso",
+          "format": "iso",
+          "buildDate": "2018-04-28",
+          "modified": "2018-04-27",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180427-0020.iso",
+          "format": "iso",
+          "buildDate": "2018-04-27",
+          "modified": "2018-04-26",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180426-0021.iso",
+          "format": "iso",
+          "buildDate": "2018-04-26",
+          "modified": "2018-04-25",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180425-0021.iso",
+          "format": "iso",
+          "buildDate": "2018-04-25",
+          "modified": "2018-04-24",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180424-0018.iso",
+          "format": "iso",
+          "buildDate": "2018-04-24",
+          "modified": "2018-04-23",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180423-0231.iso",
+          "format": "iso",
+          "buildDate": "2018-04-23",
+          "modified": "2018-04-22",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180422-0021.iso",
+          "format": "iso",
+          "buildDate": "2018-04-22",
+          "modified": "2018-04-21",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180421-0141.iso",
+          "format": "iso",
+          "buildDate": "2018-04-21",
+          "modified": "2018-04-20",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180420-0538.iso",
+          "format": "iso",
+          "buildDate": "2018-04-20",
+          "modified": "2018-04-20",
+          "size": "899.7 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180412-0146.iso",
+          "format": "iso",
+          "buildDate": "2018-04-12",
+          "modified": "2018-04-11",
+          "size": "949.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180411-0110.iso",
+          "format": "iso",
+          "buildDate": "2018-04-11",
+          "modified": "2018-04-10",
+          "size": "949.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180410-0020.iso",
+          "format": "iso",
+          "buildDate": "2018-04-10",
+          "modified": "2018-04-09",
+          "size": "949.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180409-0019.iso",
+          "format": "iso",
+          "buildDate": "2018-04-09",
+          "modified": "2018-04-08",
+          "size": "949.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180408-0051.iso",
+          "format": "iso",
+          "buildDate": "2018-04-08",
+          "modified": "2018-04-07",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180407-0023.iso",
+          "format": "iso",
+          "buildDate": "2018-04-07",
+          "modified": "2018-04-06",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180406-0157.iso",
+          "format": "iso",
+          "buildDate": "2018-04-06",
+          "modified": "2018-04-05",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180405-0053.iso",
+          "format": "iso",
+          "buildDate": "2018-04-05",
+          "modified": "2018-04-04",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180404-0153.iso",
+          "format": "iso",
+          "buildDate": "2018-04-04",
+          "modified": "2018-04-03",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180403-0037.iso",
+          "format": "iso",
+          "buildDate": "2018-04-03",
+          "modified": "2018-04-02",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180402-0059.iso",
+          "format": "iso",
+          "buildDate": "2018-04-02",
+          "modified": "2018-04-01",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180401-0045.iso",
+          "format": "iso",
+          "buildDate": "2018-04-01",
+          "modified": "2018-03-31",
+          "size": "1.0 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180328-0142.iso",
+          "format": "iso",
+          "buildDate": "2018-03-28",
+          "modified": "2018-03-27",
+          "size": "966.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180327-0304.iso",
+          "format": "iso",
+          "buildDate": "2018-03-27",
+          "modified": "2018-03-26",
+          "size": "966.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180326-0114.iso",
+          "format": "iso",
+          "buildDate": "2018-03-26",
+          "modified": "2018-03-25",
+          "size": "966.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180323-0240.iso",
+          "format": "iso",
+          "buildDate": "2018-03-23",
+          "modified": "2018-03-22",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180322-0433.iso",
+          "format": "iso",
+          "buildDate": "2018-03-22",
+          "modified": "2018-03-22",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180321-0500.iso",
+          "format": "iso",
+          "buildDate": "2018-03-21",
+          "modified": "2018-03-21",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180320-0254.iso",
+          "format": "iso",
+          "buildDate": "2018-03-20",
+          "modified": "2018-03-19",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180319-0041.iso",
+          "format": "iso",
+          "buildDate": "2018-03-19",
+          "modified": "2018-03-18",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.1-Beta-android_x86_64-NIGHTLY-20180318-1855.iso",
+          "format": "iso",
+          "buildDate": "2018-03-18",
+          "modified": "2018-03-18",
+          "size": "984.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-10.0",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "10.0",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta-android_x86_64-OFFICIAL-20180312-2126_k4.15-sb-ga-jwd_m17.3.6_surface-pro-4.iso",
+          "format": "iso",
+          "buildDate": "2018-03-12",
+          "modified": "2018-03-13",
+          "size": "940.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta-android_x86_64-OFFICIAL-20180312-1933_k4.15-sb-ga-jwd_m17.3.6_surface-book.iso",
+          "format": "iso",
+          "buildDate": "2018-03-12",
+          "modified": "2018-03-13",
+          "size": "937.4 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta-android_x86_64-OFFICIAL-20180304-1456_k4.16rc3-ga-jdw-2_m18.1.0-devel_w09_fw.iso",
+          "format": "iso",
+          "buildDate": "2018-03-04",
+          "modified": "2018-03-06",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta-android_x86_64-OFFICIAL-20180303-2244_k4.9.83-ax86-ipts-gal_m17.3.6dev_fw.iso",
+          "format": "iso",
+          "buildDate": "2018-03-03",
+          "modified": "2018-03-06",
+          "size": "855.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta--OFFICIAL-20180226-2112android_x86_64_k4.15.x-b-s-rt-jwd4-ys-ipts-2_m18.1.0_w07_ba2.iso",
+          "format": "iso",
+          "buildDate": "2018-02-26",
+          "modified": "2018-03-01",
+          "size": "867.2 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta--OFFICIAL-20180225-2241android_x86_64_k4.9.83-ax86-ipts-gal_m17.3.5_rcnt_ba.iso",
+          "format": "iso",
+          "buildDate": "2018-02-25",
+          "modified": "2018-03-01",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-Beta--OFFICIAL-20180225-1944android_x86_64_k4.9-ax86_m17.3.5.iso",
+          "format": "iso",
+          "buildDate": "2018-02-25",
+          "modified": "2018-03-01",
+          "size": "853.5 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20180202-2031_android_x86_64_k4.15.x-b-s-rt-jwd4-ys_m17.3.3.iso",
+          "format": "iso",
+          "buildDate": "2018-02-02",
+          "modified": "2018-02-03",
+          "size": "992.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20180201-2214_android_x86_64_k4.15.x-b-s-rt-jwd4-ys_m18.1.0-dev_w05.iso",
+          "format": "iso",
+          "buildDate": "2018-02-01",
+          "modified": "2018-02-03",
+          "size": "992.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20180112-1844android_x86_64_k4.9.54-ga-px-ax86.iso",
+          "format": "iso",
+          "buildDate": "2018-01-12",
+          "modified": "2018-01-13",
+          "size": "968.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20180112-1718android_x86_64_k4.9.54-ga-px-ts-ax86.iso",
+          "format": "iso",
+          "buildDate": "2018-01-12",
+          "modified": "2018-01-13",
+          "size": "968.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20171229-1246android_x86_64.iso",
+          "format": "iso",
+          "buildDate": "2017-12-29",
+          "modified": "2017-12-30",
+          "size": "975.2 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v10.0-PC_Beta--OFFICIAL-20171228-1522android_x86_64_k4.9.54-px.iso",
+          "format": "iso",
+          "buildDate": "2017-12-28",
+          "modified": "2017-12-29",
+          "size": "975.2 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-nightly-10.0",
+      "category": "legacy",
+      "series": "nightly",
+      "version": "10.0",
+      "assets": [
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180308-0321.iso",
+          "format": "iso",
+          "buildDate": "2018-03-08",
+          "modified": "2018-03-07",
+          "size": "859.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180307-0112.iso",
+          "format": "iso",
+          "buildDate": "2018-03-07",
+          "modified": "2018-03-06",
+          "size": "858.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180306-0205.iso",
+          "format": "iso",
+          "buildDate": "2018-03-06",
+          "modified": "2018-03-05",
+          "size": "858.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180305-0141.iso",
+          "format": "iso",
+          "buildDate": "2018-03-05",
+          "modified": "2018-03-04",
+          "size": "858.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180304-0323.iso",
+          "format": "iso",
+          "buildDate": "2018-03-04",
+          "modified": "2018-03-03",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180303-0110.iso",
+          "format": "iso",
+          "buildDate": "2018-03-03",
+          "modified": "2018-03-02",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180302-0113.iso",
+          "format": "iso",
+          "buildDate": "2018-03-02",
+          "modified": "2018-03-01",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180301-0138.iso",
+          "format": "iso",
+          "buildDate": "2018-03-01",
+          "modified": "2018-02-28",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/nightly/Bliss-v10.0-Beta-android_x86_64-NIGHTLY-20180228-2317.iso",
+          "format": "iso",
+          "buildDate": "2018-02-28",
+          "modified": "2018-02-28",
+          "size": "861.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-8.0",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "8.0",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Oreo/Bliss-v8.0-Alpha--OFFICIAL-20171211-2118android_x86_64.iso",
+          "format": "iso",
+          "buildDate": "2017-12-11",
+          "modified": "2017-12-12",
+          "size": "883.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Nougat/Bliss-v8.0-Alpha--OFFICIAL-20171211-2118android_x86_64.iso",
+          "format": "iso",
+          "buildDate": "2017-12-11",
+          "modified": "2018-02-23",
+          "size": "883.9 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-7.2",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": "7.2",
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Nougat/Bliss-v7.2-android_x86_64-OFFICIAL-20171103-1727_k4.12_oto-installer.img",
+          "format": "img",
+          "buildDate": "2017-11-03",
+          "modified": "2017-11-03",
+          "size": "797.5 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Nougat/Bliss-v7.2-android_x86_64-OFFICIAL-20171103-0937_k4.12_oto-installer.iso",
+          "format": "iso",
+          "buildDate": "2017-11-03",
+          "modified": "2017-11-03",
+          "size": "751.8 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Nougat/Bliss-v7.2-android_x86_64-OFFICIAL-20171024-1354_k4.12_cb_ipts.iso",
+          "format": "iso",
+          "buildDate": "2017-10-24",
+          "modified": "2017-10-28",
+          "size": "747.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/bleeding_edge/archived/Nougat/Bliss-v7.2-android_x86_64-OFFICIAL-20171016-2034_k4.12-atsp.iso",
+          "format": "iso",
+          "buildDate": "2017-10-16",
+          "modified": "2017-10-17",
+          "size": "747.6 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-nougat-stable-unsupported-7.2",
+      "category": "legacy",
+      "series": "Nougat stable - Unsupported",
+      "version": "7.2",
+      "assets": [
+        {
+          "path": "Official/Archive/Nougat stable - Unsupported/Bliss-v7.2-android_x86_64-OFFICIAL-20171014-1552_k4.4.iso",
+          "format": "iso",
+          "buildDate": "2017-10-14",
+          "modified": "2017-10-15",
+          "size": "738.2 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/Nougat stable - Unsupported/Bliss-v7.2-android_x86_64-OFFICIAL-20171014-1217_k4.9.iso",
+          "format": "iso",
+          "buildDate": "2017-10-14",
+          "modified": "2017-10-15",
+          "size": "743.4 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-udoo-7.2",
+      "category": "legacy",
+      "series": "udoo",
+      "version": "7.2",
+      "assets": [
+        {
+          "path": "Official/Archive/udoo/Bliss-v7.2-android_x86_64-OFFICIAL-20170907-0021_udoo-x86_01.img",
+          "format": "img",
+          "buildDate": "2017-09-07",
+          "modified": "2017-09-08",
+          "size": "802.0 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/udoo/Bliss-v7.2-android_x86_64-OFFICIAL-20170716-1404_k4.9-ax86_m13.0.6_UEFI_01.img",
+          "format": "img",
+          "buildDate": "2017-07-16",
+          "modified": "2017-07-18",
+          "size": "868.3 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        },
+        {
+          "path": "Official/Archive/udoo/Bliss-v7.2-android_x86_64-OFFICIAL-20170626-1442_k4.9-b_m17.1_pw_rc_01.img",
+          "format": "img",
+          "buildDate": "2017-06-26",
+          "modified": "2017-06-27",
+          "size": "859.2 MB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    },
+    {
+      "id": "legacy-bleeding-edge-unversioned",
+      "category": "legacy",
+      "series": "bleeding_edge",
+      "version": null,
+      "assets": [
+        {
+          "path": "Official/Archive/bleeding_edge/QEMU builds - Pie/bliss-x86-11.9.Android_x86_64.rpm",
+          "format": "rpm",
+          "buildDate": null,
+          "modified": "2019-06-02",
+          "size": "1.4 GB",
+          "architecture": "x86_64",
+          "edition": null,
+          "target": null,
+          "changelog": null,
+          "checksums": []
+        }
+      ]
+    }
+  ]
+}
