@@ -6,8 +6,14 @@ import { SectionNav } from "@/components/layout/section-nav";
 import { ActionLink } from "@/components/ui/action-link";
 
 import { ReleaseEntry } from "@/features/downloads/components/release-entry";
+import {
+  BuildFilters,
+  type ReleaseFilters,
+  filterReleases,
+  historyHref,
+} from "@/features/downloads/components/release-filters";
 
-import { externalRoutes, routes } from "@/config/routes";
+import { externalRoutes } from "@/config/routes";
 
 import catalog from "@/data/releases.json";
 import { type Release, catalogSchema } from "@/services/downloads/schemas";
@@ -54,8 +60,9 @@ function versionLabel({ series, version }: Release) {
   }
 }
 
-export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
-  const entries = releases.filter((release) => release.category === category);
+export function ReleaseHistory(filters: ReleaseFilters) {
+  const { category } = filters;
+  const { entries, ...options } = filterReleases(releases, filters);
   const links = entries.map((release) => ({ id: release.id, label: versionLabel(release) }));
   const count = entries.reduce((total, entry) => total + entry.assets.length, 0);
   return (
@@ -83,7 +90,7 @@ export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
           {categories.map(({ value, label }) => (
             <ActionLink
               key={value}
-              href={routes.download + (value === "iso" ? "" : "?category=" + value) + "#releases"}
+              href={historyHref({ category: value })}
               aria-current={value === category ? "page" : undefined}
               className="border-b-2 border-transparent py-3 text-sm font-semibold hover:text-ink aria-[current=page]:border-brand aria-[current=page]:text-brand"
             >
@@ -91,14 +98,15 @@ export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
             </ActionLink>
           ))}
         </nav>
-        <span className="py-2 font-mono text-xs max-sm:hidden">
+        <span className="py-2 font-mono text-xs">
           {count} {count === 1 ? "file" : "files"}
         </span>
       </div>
       <p className="mt-4 text-sm">{categories.find((item) => item.value === category)?.note}</p>
+      <BuildFilters {...options} />
       {entries.length ? (
         <div className="mt-6 grid grid-cols-1 wide:grid-cols-[24%_minmax(0,1fr)] wide:gap-[5%]">
-          <SectionNav key={category} label="Release versions" items={links} />
+          <SectionNav key={historyHref(options.selected)} label="Release versions" items={links} />
           <div className="relative min-w-0 wide:pl-9 wide:before:absolute wide:before:top-13 wide:before:bottom-0 wide:before:left-0 wide:before:w-px wide:before:bg-line">
             {entries.map((release) => (
               <ReleaseEntry key={release.id} release={release} label={versionLabel(release)} />
@@ -106,7 +114,10 @@ export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
           </div>
         </div>
       ) : (
-        <p className="mt-8">No files are available in this category.</p>
+        <p className="mt-8">
+          No builds match this selection.{" "}
+          <ActionLink href={historyHref({ category })}>Clear filters</ActionLink>
+        </p>
       )}
     </Section>
   );

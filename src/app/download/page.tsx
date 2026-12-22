@@ -13,10 +13,20 @@ export const metadata: Metadata = pageMetadata(
 );
 
 type DownloadPageProps = Readonly<{
-  searchParams: Promise<{ category?: string | string[] }>;
+  searchParams: Promise<{
+    category?: string | string[];
+    edition?: string | string[];
+    target?: string | string[];
+  }>;
 }>;
 
 export default async function Page({ searchParams }: DownloadPageProps) {
-  const { category } = await searchParams;
-  return <Downloads category={category === "ota" || category === "legacy" ? category : "iso"} />;
+  const { category, edition, target } = await searchParams;
+  return (
+    <Downloads
+      category={category === "ota" || category === "legacy" ? category : "iso"}
+      edition={typeof edition === "string" ? edition : undefined}
+      target={typeof target === "string" ? target : undefined}
+    />
+  );
 }
