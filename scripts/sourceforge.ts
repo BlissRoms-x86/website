@@ -41,12 +41,17 @@ export function parseDirectory(directory: string, html: string) {
     if (folder && (href === ".." || href === "../")) continue;
 
     const link = new URL(href, base);
+    // Match fileUrl's encoding without turning escaped slashes into path separators.
+    const pathname = link.pathname
+      .split("/")
+      .map((segment) => encodeURIComponent(decodeURIComponent(segment)))
+      .join("/");
     const name = decodeURIComponent(
-      link.pathname.slice(base.pathname.length).replace(folder ? /\/$/ : /\/download$/, ""),
+      pathname.slice(base.pathname.length).replace(folder ? /\/$/ : /\/download$/, ""),
     );
     if (
       link.origin !== root.origin ||
-      !link.pathname.startsWith(base.pathname) ||
+      !pathname.startsWith(base.pathname) ||
       !name ||
       /[/\\\0]/.test(name) ||
       seen.has(name)
