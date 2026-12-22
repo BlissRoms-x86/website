@@ -1,14 +1,10 @@
-const root = new URL("https://sourceforge.net/projects/blissos-x86/files/");
+import { fileUrl, sourceForgeRoot } from "../src/services/downloads/sourceforge.ts";
 
 export type SourceFile = {
   path: string;
   modified: string | null;
   size: string | null;
 };
-
-export function fileUrl(path: string) {
-  return new URL(path.split("/").map(encodeURIComponent).join("/"), root);
-}
 
 function plainText(html: string) {
   return html
@@ -50,7 +46,7 @@ export function parseDirectory(directory: string, html: string) {
       pathname.slice(base.pathname.length).replace(folder ? /\/$/ : /\/download$/, ""),
     );
     if (
-      link.origin !== root.origin ||
+      link.origin !== sourceForgeRoot.origin ||
       !pathname.startsWith(base.pathname) ||
       !name ||
       /[/\\\0]/.test(name) ||

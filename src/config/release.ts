@@ -1,5 +1,3 @@
-import { externalRoutes } from "./routes.ts";
-
 type ReleaseConfig = Readonly<{
   updated: string;
   badge: string;
@@ -11,7 +9,7 @@ type ReleaseConfig = Readonly<{
     emphasis: string;
     description: string;
     primaryLabel: string;
-    primaryHref: `https://${string}`;
+    primaryHref: `#${string}` | `https://${string}`;
   }>;
 }>;
 
@@ -29,7 +27,7 @@ export const release = {
     emphasis: "archives.",
     description:
       "No current official ISO. SourceForge hosts older builds without updates or support.",
-    primaryLabel: "Open archive",
-    primaryHref: externalRoutes.archive,
+    primaryLabel: "Browse releases",
+    primaryHref: "#releases",
   },
 } as const satisfies ReleaseConfig;

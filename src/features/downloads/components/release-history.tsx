@@ -1,0 +1,113 @@
+import { ArrowUpRightIcon } from "@phosphor-icons/react/dist/ssr/ArrowUpRight";
+
+import { Section } from "@/components/layout/section";
+import { SectionHeading } from "@/components/layout/section-heading";
+import { SectionNav } from "@/components/layout/section-nav";
+import { ActionLink } from "@/components/ui/action-link";
+
+import { ReleaseEntry } from "@/features/downloads/components/release-entry";
+
+import { externalRoutes, routes } from "@/config/routes";
+
+import catalog from "@/data/releases.json";
+import { type Release, catalogSchema } from "@/services/downloads/schemas";
+import { sourceForgeRoot } from "@/services/downloads/sourceforge";
+
+type Category = Release["category"];
+const categories = [
+  {
+    value: "iso",
+    label: "ISO images",
+    note: "These installation images are archived and no longer receive updates.",
+  },
+  {
+    value: "ota",
+    label: "OTA updates",
+    note: "These ZIP packages are for specific builds and devices. They aren’t installation images.",
+  },
+  {
+    value: "legacy",
+    label: "Legacy",
+    note: "These older releases include experimental builds and nightlies. They’re unsupported.",
+  },
+] as const satisfies readonly { value: Category; label: string; note: string }[];
+
+const { releases } = catalogSchema.parse(catalog);
+
+function versionLabel({ series, version }: Release) {
+  const suffix = version ?? "(unversioned)";
+  switch (series) {
+    case "BlissOSZenith":
+      return "Zenith " + suffix;
+    case "desktopalpha":
+      return "Desktop Alpha " + suffix;
+    case "nightly":
+      return "Nightly " + suffix;
+    case "udoo":
+      return "UDOO " + suffix;
+    case "bleeding_edge":
+      return "Experimental " + suffix;
+    case "Nougat stable - Unsupported":
+      return "Nougat " + suffix;
+    default:
+      return suffix;
+  }
+}
+
+export function ReleaseHistory({ category }: Readonly<{ category: Category }>) {
+  const entries = releases.filter((release) => release.category === category);
+  const links = entries.map((release) => ({ id: release.id, label: versionLabel(release) }));
+  const count = entries.reduce((total, entry) => total + entry.assets.length, 0);
+  return (
+    <Section id="releases" aria-labelledby="history-heading">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <SectionHeading id="history-heading" emphasis="history.">
+          Release
+        </SectionHeading>
+        <ActionLink
+          variant="text"
+          className="text-brand"
+          href={
+            category === "ota"
+              ? sourceForgeRoot.href + "OTA/"
+              : category === "legacy"
+                ? externalRoutes.archive + "Archive/"
+                : externalRoutes.archive
+          }
+        >
+          View on SourceForge <ArrowUpRightIcon aria-hidden="true" size={17} />
+        </ActionLink>
+      </div>
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-line">
+        <nav aria-label="Release categories" className="flex gap-5 max-sm:gap-3">
+          {categories.map(({ value, label }) => (
+            <ActionLink
+              key={value}
+              href={routes.download + (value === "iso" ? "" : "?category=" + value) + "#releases"}
+              aria-current={value === category ? "page" : undefined}
+              className="border-b-2 border-transparent py-3 text-sm font-semibold hover:text-ink aria-[current=page]:border-brand aria-[current=page]:text-brand"
+            >
+              {label}
+            </ActionLink>
+          ))}
+        </nav>
+        <span className="py-2 font-mono text-xs max-sm:hidden">
+          {count} {count === 1 ? "file" : "files"}
+        </span>
+      </div>
+      <p className="mt-4 text-sm">{categories.find((item) => item.value === category)?.note}</p>
+      {entries.length ? (
+        <div className="mt-6 grid grid-cols-1 wide:grid-cols-[24%_minmax(0,1fr)] wide:gap-[5%]">
+          <SectionNav key={category} label="Release versions" items={links} />
+          <div className="min-w-0 wide:border-l wide:border-line wide:pl-9">
+            {entries.map((release) => (
+              <ReleaseEntry key={release.id} release={release} label={versionLabel(release)} />
+            ))}
+          </div>
+        </div>
+      ) : (
+        <p className="mt-8">No files are available in this category.</p>
+      )}
+    </Section>
+  );
+}

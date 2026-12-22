@@ -1,7 +1,8 @@
 import { mkdir, rename, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 
-import { type SourceFile, fileUrl, inventory, parseDirectory } from "./sourceforge.ts";
+import { fileUrl } from "../src/services/downloads/sourceforge.ts";
+import { type SourceFile, inventory, parseDirectory } from "./sourceforge.ts";
 
 const pending = new Set([""]);
 const files: SourceFile[] = [];

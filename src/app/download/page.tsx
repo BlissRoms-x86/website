@@ -12,6 +12,11 @@ export const metadata: Metadata = pageMetadata(
   "Find archived Bliss OS images on SourceForge, check official ISO availability and read the clean installation guidance before switching builds.",
 );
 
-export default function Page() {
-  return <Downloads />;
+type DownloadPageProps = Readonly<{
+  searchParams: Promise<{ category?: string | string[] }>;
+}>;
+
+export default async function Page({ searchParams }: DownloadPageProps) {
+  const { category } = await searchParams;
+  return <Downloads category={category === "ota" || category === "legacy" ? category : "iso"} />;
 }
