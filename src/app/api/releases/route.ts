@@ -1,3 +1,4 @@
+import { cachedReleaseResponse } from "@/services/downloads/cache.server";
 import { releases } from "@/services/downloads/catalog.server";
 import { categorySchema } from "@/services/downloads/schemas";
 import { downloadUrl } from "@/services/downloads/sourceforge";
@@ -25,9 +26,13 @@ export function GET(request: Request) {
   }
 
   const [category] = result.data;
-  const entries = category ? catalog.filter((release) => release.category === category) : catalog;
-  return Response.json(
-    { releases: entries },
-    { headers: { ...headers, "Cache-Control": "public, max-age=60, s-maxage=300" } },
-  );
+  const key = new URL("/api/releases", request.url);
+  if (category) key.searchParams.set("category", category);
+  return cachedReleaseResponse(key, () => {
+    const entries = category ? catalog.filter((release) => release.category === category) : catalog;
+    return Response.json(
+      { releases: entries },
+      { headers: { ...headers, "Cache-Control": "public, max-age=60, s-maxage=300" } },
+    );
+  });
 }

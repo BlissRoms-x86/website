@@ -76,9 +76,16 @@ const algorithms = new Map<number, string>([
   [128, "SHA-512"],
 ] as const);
 
-export async function releaseFile(path: string): Promise<z.infer<typeof releaseFileSchema> | null> {
+export function findReleaseFile(path: string) {
   const build = files.get(path);
   if (!build) return null;
+  return () => readReleaseFile(path, build);
+}
+
+async function readReleaseFile(
+  path: string,
+  build: string,
+): Promise<z.infer<typeof releaseFileSchema>> {
   const text = await readText(path);
   if (path.endsWith(".txt")) return { kind: "changelog", text };
 
