@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://blissos.org"><img src="public/brand/icons/bliss-os.svg" width="88" height="88" alt="Bliss OS" /></a>
+  <a href="https://blissos.org"><img src="public/brand/bliss-os.svg" width="88" alt="Bliss OS" /></a>
 </p>
 
 <h1 align="center">Bliss OS</h1>
@@ -31,7 +31,7 @@ Open [localhost:3001](http://localhost:3001). You can edit the site without cred
 
 ## Make a change
 
-The [editing guide](ARCHITECTURE.md) shows where each page gets its content. The [launch checklist](TODO.md) tracks outstanding work for the domain switch. For Worker previews, deployment, analytics, ads and rollback, see the [build guide](BUILD.md).
+The [editing guide](ARCHITECTURE.md) shows where each page gets its content. For Worker previews, deployment, analytics, ads and rollback, see the [build guide](BUILD.md).
 
 Before you contribute, read the [contribution guide](CONTRIBUTING.md), [Code of Conduct](CODE_OF_CONDUCT.md) and [CLA](CLA.md). Run `pnpm check` before opening a pull request. In the description, list the affected URLs and explain how you tested them.
 
