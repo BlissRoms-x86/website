@@ -1,34 +1,33 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 
-import { useQuery } from "@tanstack/react-query";
+import { CopyIcon } from "@phosphor-icons/react/dist/csr/Copy";
+import { queryOptions, useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 
 import { ActionLink } from "@/components/ui/action-link";
+import { IconButton } from "@/components/ui/icon-button";
+
+import { Changelog } from "@/features/downloads/components/changelog";
 
 import { fetchJson } from "@/lib/api/client";
 
 import { releaseFileSchema } from "@/services/downloads/release-file";
 import { fileUrl } from "@/services/downloads/sourceforge";
 
-async function copyChecksum(value: string) {
-  try {
-    await navigator.clipboard.writeText(value);
-    toast.success("Checksum copied");
-  } catch {
-    toast.error("Select the checksum and copy it manually.");
-  }
-}
-
-function Preview({ path }: Readonly<{ path: string }>) {
-  const { data, isFetching, refetch } = useQuery({
+function fileQuery(path: string) {
+  return queryOptions({
     queryKey: ["release-file", path],
     queryFn: ({ signal }) =>
       fetchJson("/api/releases/file?" + new URLSearchParams({ path }), releaseFileSchema, signal),
-    staleTime: 3600000,
+    staleTime: 3_600_000,
     retry: false,
   });
+}
+
+function Preview({ path }: Readonly<{ path: string }>) {
+  const { data, isFetching, refetch } = useQuery(fileQuery(path));
   if (!data)
     return (
       <div role="status">
@@ -48,53 +47,106 @@ function Preview({ path }: Readonly<{ path: string }>) {
         )}
       </div>
     );
-  if (data.kind === "changelog")
-    return (
-      <pre
-        tabIndex={0}
-        className="max-h-64 overflow-auto overscroll-contain font-sans text-sm leading-relaxed whitespace-pre-wrap"
-      >
-        {data.text}
-      </pre>
-    );
+  if (data.kind === "changelog") return <Changelog text={data.text} />;
   return (
     <div>
-      <div className="mb-1 flex items-center justify-between font-semibold">
-        {data.algorithm}
-        <button
-          type="button"
-          className="py-1 text-brand hover:text-ink"
-          onClick={() => void copyChecksum(data.text)}
-        >
-          Copy checksum
-        </button>
-      </div>
+      <div className="mb-1 font-semibold">{data.algorithm}</div>
       <code className="block font-mono text-xs break-all select-all">{data.text}</code>
     </div>
   );
 }
 
-export function ReleaseDetails({ paths }: Readonly<{ paths: string[] }>) {
-  const [open, setOpen] = useState(false);
+type DetailsProps = Readonly<{
+  changelog: string | null;
+  checksums: readonly string[];
+  filename: string;
+}>;
+
+export function ReleaseDetails({ changelog, checksums, filename }: DetailsProps) {
+  const [active, setActive] = useState<string | null>(null);
+  const [copying, setCopying] = useState(false);
+  const id = useId();
+  const client = useQueryClient();
+  const paths = changelog ? [changelog, ...checksums] : checksums;
+  const checksum = checksums.find((path) => path === active) ?? checksums[0];
+
+  async function copyChecksum(path: string) {
+    setCopying(true);
+    try {
+      const value = client.fetchQuery(fileQuery(path)).then((file) => {
+        if (file.kind !== "checksum") throw new Error("Expected a checksum");
+        return file.text;
+      });
+      // Safari requires the clipboard call to start during the click.
+      if (typeof ClipboardItem !== "undefined" && navigator.clipboard?.write) {
+        await navigator.clipboard.write([
+          new ClipboardItem({
+            "text/plain": value.then((text) => new Blob([text], { type: "text/plain" })),
+          }),
+        ]);
+      } else {
+        const text = await value;
+        await navigator.clipboard.writeText(text);
+      }
+      toast.success("Checksum copied");
+    } catch {
+      setActive(path);
+      toast.error("Couldn’t copy the checksum. Select it manually or download the file.");
+    } finally {
+      setCopying(false);
+    }
+  }
+
   return (
-    <details
-      onToggle={(event) => setOpen(event.currentTarget.open)}
-      className="group/details px-4 pb-2 text-sm"
-    >
-      <summary className="flex min-h-8 w-fit items-center gap-2 text-xs font-semibold tracking-normal text-brand after:text-base after:content-['+'] group-open/details:after:content-['−'] hover:text-ink">
-        {paths.map((path) => (path.endsWith(".txt") ? "Changelog" : "Checksum")).join(" · ")}
-      </summary>
-      {paths.map((path) => (
-        <div key={path} className="my-2 rounded-xl bg-soft/50 p-3">
-          {open && <Preview path={path} />}
-          <ActionLink
-            className="mt-2 inline-flex py-1 text-xs font-semibold text-brand hover:underline"
-            href={fileUrl(path).href + "/download"}
-          >
-            Download {path.endsWith(".txt") ? "changelog" : "checksum file"}
-          </ActionLink>
+    <>
+      {checksum && (
+        <IconButton
+          aria-label={"Copy checksum for " + filename}
+          title="Copy checksum"
+          disabled={copying}
+          aria-busy={copying}
+          onClick={() => void copyChecksum(checksum)}
+          className="mr-3 self-center text-brand disabled:opacity-50"
+        >
+          <CopyIcon size={18} aria-hidden="true" />
+        </IconButton>
+      )}
+      <div className="col-span-full px-4 pb-2 text-sm">
+        <div className="flex flex-wrap gap-x-5">
+          {paths.map((path, index) => (
+            <button
+              type="button"
+              key={path}
+              aria-expanded={active === path}
+              aria-controls={id + index}
+              className="flex min-h-8 items-center gap-1.5 text-xs font-semibold text-brand after:text-base after:content-['+'] hover:text-ink aria-expanded:after:content-['−']"
+              onClick={() => setActive(active === path ? null : path)}
+            >
+              {path === changelog
+                ? "Changelog"
+                : checksums.length === 1
+                  ? "Checksum"
+                  : path.split(".").at(-1)?.toUpperCase()}
+            </button>
+          ))}
         </div>
-      ))}
-    </details>
+        {paths.map((path, index) => (
+          <div
+            key={path}
+            id={id + index}
+            hidden={active !== path}
+            className="my-2 rounded-xl bg-soft/50 p-3"
+          >
+            {active === path && <Preview path={path} />}
+            <ActionLink
+              className="mt-2 inline-flex py-1 text-xs font-semibold text-brand hover:underline"
+              href={fileUrl(path).href + "/download"}
+            >
+              Download {path === changelog ? "changelog" : "checksum file"}
+            </ActionLink>
+          </div>
+        ))}
+      </div>
+    </>
   );
 }

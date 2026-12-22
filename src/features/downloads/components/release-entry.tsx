@@ -20,10 +20,9 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
           asset.edition && asset.target && asset.target !== "x86_64_tablet"
             ? asset.target + " · " + asset.edition
             : filename;
-        const paths = asset.changelog ? [asset.changelog, ...asset.checksums] : asset.checksums;
         const date = asset.buildDate ?? asset.modified;
         return (
-          <li key={asset.path}>
+          <li key={asset.path} className="grid grid-cols-[minmax(0,1fr)_auto]">
             <ActionLink
               href={fileUrl(asset.path).href + "/download"}
               title={filename}
@@ -45,7 +44,13 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
                 <span className="sr-only">Download</span>
               </span>
             </ActionLink>
-            {paths.length > 0 && <ReleaseDetails paths={paths} />}
+            {(asset.changelog || asset.checksums.length > 0) && (
+              <ReleaseDetails
+                changelog={asset.changelog}
+                checksums={asset.checksums}
+                filename={filename}
+              />
+            )}
           </li>
         );
       })}
