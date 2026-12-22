@@ -1,17 +1,22 @@
+import type { KeyboardEventHandler, RefObject, UIEventHandler } from "react";
+
 import { ArrowsOutIcon } from "@phosphor-icons/react/dist/ssr/ArrowsOut";
 import * as Lightbox from "@ramka/react/lightbox";
 
 import { AppImage } from "@/components/ui/app-image";
 
-import type { useCarousel } from "@/hooks/useCarousel";
-
 import type { GalleryImage } from "./lightbox";
 
-type CarouselProps = Pick<
-  ReturnType<typeof useCarousel>,
-  "active" | "viewport" | "onScroll" | "onScrollEnd" | "onKeyDown"
-> &
-  Readonly<{ items: readonly GalleryImage[]; label: string }>;
+type CarouselProps = Readonly<{
+  items: readonly GalleryImage[];
+  label: string;
+  active: number;
+  viewport: RefObject<HTMLDivElement | null>;
+  onScroll: UIEventHandler<HTMLDivElement>;
+  onScrollEnd: UIEventHandler<HTMLDivElement>;
+  onKeyDown: KeyboardEventHandler<HTMLDivElement>;
+}>;
+
 export function ImageCarousel({
   items,
   label,

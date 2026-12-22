@@ -8,8 +8,7 @@ import { LightboxGallery } from "@/components/ui/lightbox";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 
 import { shots } from "@/features/home/data/screenshots";
-
-import { useCarousel } from "@/hooks/useCarousel";
+import { useCarousel } from "@/features/home/hooks/useCarousel";
 
 const ids = shots.map((shot) => shot.src);
 

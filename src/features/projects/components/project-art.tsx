@@ -2,10 +2,9 @@ import { AppImage } from "@/components/ui/app-image";
 
 import { projectArtwork } from "@/features/projects/data/project-artwork";
 import type { CoreProject } from "@/features/projects/data/projects";
+import { replaceUrlHash } from "@/features/projects/hooks/useUrlHash";
 
 import { cn } from "@/lib/utils";
-
-import { replaceUrlHash } from "@/hooks/useUrlHash";
 
 type Project = CoreProject["id"];
 function openFromArtwork(id: Project) {

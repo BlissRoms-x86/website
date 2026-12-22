@@ -9,10 +9,9 @@ import { ResourceLinks } from "@/components/ui/resource-links";
 
 import { projectArtwork } from "@/features/projects/data/project-artwork";
 import type { CoreProject } from "@/features/projects/data/projects";
+import { replaceUrlHash, useUrlHash } from "@/features/projects/hooks/useUrlHash";
 
 import { cn } from "@/lib/utils";
-
-import { replaceUrlHash, useUrlHash } from "@/hooks/useUrlHash";
 
 import { ProjectArt } from "./project-art";
 
