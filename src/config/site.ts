@@ -1,4 +1,4 @@
-type ThemePreference = "light" | "dark" | "system";
+export type ThemePreference = "light" | "dark" | "system";
 
 type SiteConfig = Readonly<{
   name: string;
@@ -31,7 +31,7 @@ export const site = {
   themeColor: "#0060aa",
   backgroundColor: "#fbfcff",
   manifestDisplay: "browser",
-  theme: { defaultTheme: "light", storageKey: "bliss-theme" },
+  theme: { defaultTheme: "system", storageKey: "bliss-theme" },
   socialImage: {
     url: "/images/screenshots/bliss-os-15-desktop.webp",
     width: 1920,
