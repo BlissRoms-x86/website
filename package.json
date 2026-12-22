@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "releases:discover": "node scripts/discover-releases.ts",
     "dev": "vite dev --config vite.local.config.ts --port 3001",
     "dev:cloudflare": "vite dev --port 3001",
     "build": "vite build",

@@ -30,6 +30,7 @@
     "next-env.d.ts",
     "*.ts",
     "*.mts",
+    "scripts/**/*.ts",
     "src/**/*.ts",
     "src/**/*.tsx",
     "src/**/*.mts",
