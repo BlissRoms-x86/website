@@ -1,5 +1,4 @@
-import type { ComponentProps } from "react";
-
+import { Button as ButtonPrimitive } from "@base-ui/react/button";
 import { type VariantProps, cva } from "class-variance-authority";
 
 import { cn } from "@/lib/utils";
@@ -16,12 +15,18 @@ const iconButtonVariants = cva("", {
   defaultVariants: { variant: "plain" },
 });
 type IconButtonProps = Readonly<
-  ComponentProps<"button"> & VariantProps<typeof iconButtonVariants> & { "aria-label": string }
+  Omit<ButtonPrimitive.Props, "className"> & { className?: string } & VariantProps<
+      typeof iconButtonVariants
+    > & { "aria-label": string }
 >;
 
-// React 19 forwards the ref supplied by Base UI through the remaining props.
 export function IconButton({ type = "button", variant, className, ...props }: IconButtonProps) {
   return (
-    <button type={type} className={cn(iconButtonVariants({ variant }), className)} {...props} />
+    <ButtonPrimitive
+      data-slot="icon-button"
+      type={type}
+      className={cn(iconButtonVariants({ variant }), className)}
+      {...props}
+    />
   );
 }

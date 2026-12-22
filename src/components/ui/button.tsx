@@ -1,5 +1,4 @@
-import type { ComponentProps } from "react";
-
+import { Button as ButtonPrimitive } from "@base-ui/react/button";
 import { type VariantProps, cva } from "class-variance-authority";
 
 import { cn } from "@/lib/utils";
@@ -19,10 +18,19 @@ export const buttonVariants = cva(
     defaultVariants: { variant: "secondary", size: "default" },
   },
 );
-type ButtonProps = Readonly<ComponentProps<"button"> & VariantProps<typeof buttonVariants>>;
+type ButtonProps = Readonly<
+  Omit<ButtonPrimitive.Props, "className"> & { className?: string } & VariantProps<
+      typeof buttonVariants
+    >
+>;
 
 export function Button({ type = "button", variant, size, className, ...props }: ButtonProps) {
   return (
-    <button type={type} className={cn(buttonVariants({ variant, size }), className)} {...props} />
+    <ButtonPrimitive
+      data-slot="button"
+      type={type}
+      className={cn(buttonVariants({ variant, size }), className)}
+      {...props}
+    />
   );
 }
