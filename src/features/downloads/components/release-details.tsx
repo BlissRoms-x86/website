@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { type ReactNode, useId, useState } from "react";
 
 import { CopyIcon } from "@phosphor-icons/react/dist/csr/Copy";
 import { queryOptions, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -57,12 +57,13 @@ function Preview({ path }: Readonly<{ path: string }>) {
 }
 
 type DetailsProps = Readonly<{
+  children: ReactNode;
   changelog: string | null;
   checksums: readonly string[];
   filename: string;
 }>;
 
-export function ReleaseDetails({ changelog, checksums, filename }: DetailsProps) {
+export function ReleaseDetails({ children, changelog, checksums, filename }: DetailsProps) {
   const [active, setActive] = useState<string | null>(null);
   const [copying, setCopying] = useState(false);
   const id = useId();
@@ -99,19 +100,22 @@ export function ReleaseDetails({ changelog, checksums, filename }: DetailsProps)
 
   return (
     <>
-      {checksum && (
-        <IconButton
-          aria-label={"Copy checksum for " + filename}
-          title="Copy checksum"
-          disabled={copying}
-          aria-busy={copying}
-          onClick={() => void copyChecksum(checksum)}
-          className="mr-3 self-center text-brand disabled:opacity-50"
-        >
-          <CopyIcon size={18} aria-hidden="true" />
-        </IconButton>
-      )}
-      <div className="col-span-full px-4 pb-2 text-sm">
+      <div className="flex items-center transition-colors hover:bg-soft/60 has-focus-visible:bg-soft/60">
+        {children}
+        {checksum && (
+          <IconButton
+            aria-label={"Copy checksum for " + filename}
+            title="Copy checksum"
+            disabled={copying}
+            aria-busy={copying}
+            onClick={() => void copyChecksum(checksum)}
+            className="mr-3 shrink-0 text-brand disabled:opacity-50"
+          >
+            <CopyIcon size={18} aria-hidden="true" />
+          </IconButton>
+        )}
+      </div>
+      <div className="px-4 pb-2 text-sm">
         <div className="flex flex-wrap gap-x-5">
           {paths.map((path, index) => (
             <button

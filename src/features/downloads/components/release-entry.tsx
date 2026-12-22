@@ -4,6 +4,8 @@ import { ActionLink } from "@/components/ui/action-link";
 
 import { ReleaseDetails } from "@/features/downloads/components/release-details";
 
+import { cn } from "@/lib/utils";
+
 import type { Release } from "@/services/downloads/schemas";
 import { fileUrl } from "@/services/downloads/sourceforge";
 
@@ -21,35 +23,46 @@ function ReleaseFiles({ assets }: Readonly<{ assets: readonly Asset[] }>) {
             ? asset.target + " · " + asset.edition
             : filename;
         const date = asset.buildDate ?? asset.modified;
+        const hasDetails = Boolean(asset.changelog || asset.checksums.length);
+        const download = (
+          <ActionLink
+            href={fileUrl(asset.path).href + "/download"}
+            title={filename}
+            className={cn(
+              "group flex min-w-0 flex-1 items-center gap-3 px-4 py-3 focus-visible:-outline-offset-2 sm:gap-5",
+              asset.checksums.length > 0 && "pr-2",
+              !hasDetails && "hover:bg-soft/60",
+            )}
+          >
+            <span className="min-w-0 flex-1">
+              <span className="block text-[15px] leading-snug font-semibold text-ink group-hover:text-brand">
+                {name}
+              </span>
+              <span className="mt-1 flex flex-wrap items-center gap-x-3 text-xs">
+                {date && <time dateTime={date}>{dateFormat.format(new Date(date))}</time>}
+                <span className="font-mono">{asset.architecture}</span>
+                <span>{asset.format.toUpperCase()}</span>
+              </span>
+            </span>
+            <span className="font-mono text-xs">{asset.size}</span>
+            <span className="grid size-9 shrink-0 place-items-center rounded-full bg-soft text-brand group-hover:bg-brand group-hover:text-page">
+              <DownloadSimpleIcon size={18} aria-hidden="true" />
+              <span className="sr-only">Download</span>
+            </span>
+          </ActionLink>
+        );
         return (
-          <li key={asset.path} className="grid grid-cols-[minmax(0,1fr)_auto]">
-            <ActionLink
-              href={fileUrl(asset.path).href + "/download"}
-              title={filename}
-              className="group flex items-center gap-3 px-4 py-3 hover:bg-soft/60 focus-visible:-outline-offset-2 sm:gap-5"
-            >
-              <span className="min-w-0 flex-1">
-                <span className="block text-[15px] leading-snug font-semibold text-ink group-hover:text-brand">
-                  {name}
-                </span>
-                <span className="mt-1 flex flex-wrap items-center gap-x-3 text-xs">
-                  {date && <time dateTime={date}>{dateFormat.format(new Date(date))}</time>}
-                  <span className="font-mono">{asset.architecture}</span>
-                  <span>{asset.format.toUpperCase()}</span>
-                </span>
-              </span>
-              <span className="font-mono text-xs">{asset.size}</span>
-              <span className="grid size-9 shrink-0 place-items-center rounded-full bg-soft text-brand group-hover:bg-brand group-hover:text-page">
-                <DownloadSimpleIcon size={18} aria-hidden="true" />
-                <span className="sr-only">Download</span>
-              </span>
-            </ActionLink>
-            {(asset.changelog || asset.checksums.length > 0) && (
+          <li key={asset.path}>
+            {hasDetails ? (
               <ReleaseDetails
                 changelog={asset.changelog}
                 checksums={asset.checksums}
                 filename={filename}
-              />
+              >
+                {download}
+              </ReleaseDetails>
+            ) : (
+              download
             )}
           </li>
         );
