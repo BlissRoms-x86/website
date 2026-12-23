@@ -1,4 +1,6 @@
-import { ActionLink } from "@/components/ui/action-link";
+"use client";
+
+import type { ComponentProps } from "react";
 
 import { routes } from "@/config/routes";
 
@@ -11,12 +13,54 @@ export type ReleaseFilters = Readonly<{
   target?: string;
 }>;
 
+export function readReleaseFilters(params: Pick<URLSearchParams, "getAll">): ReleaseFilters {
+  function singleValue(key: string) {
+    const values = params.getAll(key);
+    return values.length === 1 ? values[0] : undefined;
+  }
+  const category = singleValue("category");
+  return {
+    category: category === "ota" || category === "legacy" ? category : "iso",
+    edition: singleValue("edition"),
+    target: singleValue("target"),
+  };
+}
+
 export function historyHref({ category, edition, target }: ReleaseFilters) {
   const params = new URLSearchParams();
   if (category !== "iso") params.set("category", category);
   if (edition) params.set("edition", edition);
   if (target) params.set("target", target);
   return routes.download + (params.size ? "?" + params.toString() : "") + "#releases";
+}
+
+// A real href preserves opening in a new tab and navigation without JavaScript.
+// Ordinary clicks update the App Router's search params without a route request.
+export function ReleaseFilterLink({
+  href,
+  ...props
+}: Readonly<Omit<ComponentProps<"a">, "href" | "onClick"> & { href: string }>) {
+  return (
+    <a
+      {...props}
+      href={href}
+      onClick={(event) => {
+        if (
+          event.defaultPrevented ||
+          event.button !== 0 ||
+          event.metaKey ||
+          event.ctrlKey ||
+          event.shiftKey ||
+          event.altKey
+        )
+          return;
+        event.preventDefault();
+        if (window.location.href !== event.currentTarget.href) {
+          window.history.pushState(null, "", href);
+        }
+      }}
+    />
+  );
 }
 
 export function filterReleases(releases: readonly Release[], filters: ReleaseFilters) {
@@ -72,14 +116,14 @@ export function BuildFilters({ selected, files, editions, targets }: FilterProps
               [other]: keepOther ? selected[other] : undefined,
             });
             return (
-              <ActionLink
+              <ReleaseFilterLink
                 key={value ?? "all"}
                 href={href}
                 aria-current={active ? "true" : undefined}
                 className="rounded-full px-3 py-1.5 text-sm font-medium hover:text-ink aria-[current=true]:bg-soft aria-[current=true]:text-brand pointer-coarse:py-2"
               >
                 {value === "x86_64_tablet" ? "Tablet" : (value ?? "All")}
-              </ActionLink>
+              </ReleaseFilterLink>
             );
           })}
         </div>

@@ -1,4 +1,4 @@
-import { DownloadSimpleIcon } from "@phosphor-icons/react/dist/ssr/DownloadSimple";
+import { DownloadSimpleIcon } from "@phosphor-icons/react/dist/csr/DownloadSimple";
 
 import { ActionLink } from "@/components/ui/action-link";
 
