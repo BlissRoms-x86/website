@@ -2,7 +2,7 @@ import { bindings, defineConfig, defineWorker } from "cf/config";
 
 export default defineConfig({
   worker: defineWorker({
-    name: "bliss-os-web",
+    name: "blissos-web",
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-07",
     compatibilityFlags: ["nodejs_compat"],

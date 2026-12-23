@@ -1,7 +1,7 @@
 {
-  "name": "bliss-os-web",
+  "name": "blissos-web",
   "description": "The official Bliss OS website for Android on PCs, development status, projects and archived releases.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "releases:discover": "node scripts/discover-releases.ts",
