@@ -1,6 +1,6 @@
 # Building and deploying the Bliss OS website
 
-The site runs on Cloudflare Workers. [`cloudflare.config.ts`](cloudflare.config.ts) defines the `bliss-os-web` Worker and enables its `workers.dev` address. Cloudflare manages the production domain separately. Editing the URL in [site metadata](src/config/site.ts) leaves traffic routing unchanged.
+The site runs on Cloudflare Workers. [`cloudflare.config.ts`](cloudflare.config.ts) defines the `blissos-web` Worker and enables its `workers.dev` address. Cloudflare manages the production domain separately. Editing the URL in [site metadata](src/config/site.ts) leaves traffic routing unchanged.
 
 ## Local development
 
