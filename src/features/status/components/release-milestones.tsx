@@ -25,9 +25,17 @@ export function ReleaseMilestones() {
         >
           Release
         </SectionHeading>
-        <Filters options={labels} name="status" legend="Filter status" />
+        <Filters
+          options={labels}
+          name="status"
+          legend="Filter status"
+          resultsId="milestone-results"
+        />
       </div>
-      <ol className="relative pl-3 before:absolute before:top-3.5 before:bottom-0 before:left-3 before:w-px before:bg-line max-sm:pl-2 max-sm:before:left-2 max-sm:[&_li:not(:last-child)]:pb-6">
+      <ol
+        id="milestone-results"
+        className="relative scroll-mt-11 pl-3 before:absolute before:top-3.5 before:bottom-0 before:left-3 before:w-px before:bg-line max-nav:scroll-mt-22 max-sm:pl-2 max-sm:before:left-2 max-sm:[&_li:not(:last-child)]:pb-6"
+      >
         {milestones.map(({ state, title, body }) => (
           <li
             className={cn(
