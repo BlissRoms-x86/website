@@ -1,16 +1,17 @@
 import { ArrowUpRightIcon } from "@phosphor-icons/react/dist/ssr/ArrowUpRight";
 
 import { Section } from "@/components/layout/section";
-import { SectionHeading } from "@/components/layout/section-heading";
 import { ActionLink } from "@/components/ui/action-link";
 
+import { CommunityStory } from "@/features/support/components/community-story";
 import { funds } from "@/features/support/data/funding";
 
 export function Donations() {
   return (
-    <Section id="donate">
-      <SectionHeading emphasis="give.">Choose where to</SectionHeading>
-      <div data-reveal="" className="my-8 divide-y divide-line border-y border-line">
+    <Section>
+      <CommunityStory />
+      <h3 id="donate">Choose where to give.</h3>
+      <div data-reveal="" className="mt-4 mb-8 divide-y divide-line border-y border-line">
         {funds.map(({ name, body, href, icon: Icon }, i) => {
           return (
             <ActionLink

@@ -27,6 +27,7 @@ export const routes = {
   lineout: "/projects#lineout",
   proposeApp: "/projects#propose-app",
   donate: "/support#donate",
+  behindBlissOS: "/support#behind-bliss-os",
   docsTesting: "/contribute#docs-testing",
 } as const satisfies Readonly<Record<string, `/${string}`>>;
 export type InternalRoute = (typeof routes)[keyof typeof routes];

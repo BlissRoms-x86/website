@@ -1,5 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 
+import { SectionDescription } from "@/components/layout/section-description";
+
 type SectionHeadingProps = Readonly<
   ComponentProps<"h2"> & {
     emphasis?: ReactNode;
@@ -26,7 +28,11 @@ export function SectionHeading({
           </>
         )}
       </h2>
-      {description && <p className={descriptionClassName}>{description}</p>}
+      {description && (
+        <SectionDescription as="p" className={descriptionClassName}>
+          {description}
+        </SectionDescription>
+      )}
     </>
   );
 }

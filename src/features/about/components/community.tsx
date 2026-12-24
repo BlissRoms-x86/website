@@ -9,7 +9,20 @@ export function Community() {
   return (
     <Section id="get-involved" layout="split">
       <div>
-        <SectionHeading emphasis="community.">Join the</SectionHeading>
+        <SectionHeading
+          emphasis="community."
+          description={
+            <>
+              For years, our developers and contributors have adapted Android to PCs, sharing what
+              they learn through open-source projects and real-world testing.{" "}
+              <ActionLink href={routes.behindBlissOS}>
+                Learn why human-led development matters and support our work.
+              </ActionLink>
+            </>
+          }
+        >
+          Join the
+        </SectionHeading>
         <ResourceLinks
           items={[
             { label: "Contribute", href: routes.contribute },
