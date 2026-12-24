@@ -1,0 +1,220 @@
+@import "tailwindcss";
+@import "shadcn/tailwind.css";
+
+:root {
+  color-scheme: light;
+  --base: #fbfcff;
+  --panel: white;
+  --ink: #00212e;
+  --muted-foreground: #545e73;
+  --blue: #0060aa;
+  --line: #172b551c;
+  --soft: #e4f3ff;
+  --glow: #acd9ff;
+  --aqua: #a7eaff;
+  --green: #107852;
+  --error: #ad2943;
+}
+.dark {
+  color-scheme: dark;
+  --base: #061923;
+  --panel: #0d2735;
+  --ink: #f6f7ff;
+  --muted-foreground: #abc4d2;
+  --blue: #68ceff;
+  --line: #b9e8ff29;
+  --soft: #103448;
+  --glow: #104569;
+  --aqua: #105773;
+  --green: #68e4b7;
+  --error: var(--color-rose-300);
+}
+
+/* Move gallery controls below the image on phones, or to the sides on short screens. */
+@custom-variant viewer-narrow {
+  @media (width < 760px) and (height > 500px) {
+    @slot;
+  }
+}
+@custom-variant viewer-short {
+  @media (height <= 500px) {
+    @slot;
+  }
+}
+
+@custom-variant effects {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-motion="off"]) & {
+      @slot;
+    }
+  }
+}
+@custom-variant dark (&:where(.dark, .dark *));
+@theme inline {
+  --breakpoint-compact: 360px;
+  --breakpoint-nav: 850px;
+  --breakpoint-wide: 850px;
+  --color-page: var(--base);
+  --color-surface: var(--panel);
+  --color-ink: var(--ink);
+  --color-brand: var(--blue);
+  --color-bliss-blue: #0060aa;
+  --color-bliss-cyan: #00a8ec;
+  --color-background: var(--base);
+  --color-foreground: var(--ink);
+  --color-card: var(--panel);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--panel);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--blue);
+  --color-primary-foreground: var(--base);
+  --color-secondary: var(--soft);
+  --color-secondary-foreground: var(--blue);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--soft);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--error);
+  --color-destructive-foreground: var(--panel);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--blue);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-success: var(--green);
+  --color-error: var(--error);
+  --color-error-border: #cd4158;
+  --font-sans:
+    var(--font-inter, Inter), -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-paper-mono, ui-monospace), SFMono-Regular, Menlo, Consolas, monospace;
+  /* Paper Mono duospace glyphs and single-story a. */
+  --font-mono--font-feature-settings: "ss02" 1, "cv01" 1;
+}
+@layer base {
+  body {
+    @apply bg-page font-sans tracking-[-.012em] text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  dt,
+  summary {
+    @apply leading-[1.08] font-[690] tracking-tighter text-balance text-ink;
+  }
+  h1 em,
+  h2 em {
+    @apply text-brand italic;
+  }
+  h2 {
+    @apply text-[clamp(36px,3.8vw,56px)] leading-[1.04] tracking-[-.064em] max-sm:text-[clamp(29px,8.4vw,39px)] max-sm:leading-[1.08];
+  }
+  h3,
+  dt,
+  summary {
+    @apply text-[clamp(21px,1.75vw,26px)] leading-tight font-[620] tracking-[-.04em];
+  }
+  a,
+  summary,
+  button {
+    @apply cursor-pointer transition-[color,background-color,transform,box-shadow];
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-brand;
+  }
+  [id] {
+    @apply scroll-mt-6 max-nav:scroll-mt-22;
+  }
+  img,
+  .brand-mark,
+  .art,
+  .hub {
+    @apply select-none;
+    -webkit-touch-callout: none;
+    -webkit-user-drag: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+.brand-mark {
+  mask: url(/brand/bliss-os.svg) center/contain no-repeat;
+}
+.hero:before,
+.opening:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 32% 46% at 87% 45%, var(--aqua), transparent),
+    radial-gradient(ellipse 42% 50% at 73% 50%, var(--glow), transparent);
+  opacity: 0.85;
+}
+@media (width < 850px) {
+  .hero:before,
+  .opening:before {
+    background: radial-gradient(ellipse 80% 34% at 62% 74%, var(--glow), transparent);
+  }
+}
+/* One full-width glow layer. Both lobes fade before reaching the edges. */
+.demos:before {
+  content: "";
+  position: absolute;
+  inset: -1rem -3%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse 28% 42% at 27% 38%,
+      color-mix(in srgb, var(--glow) 65%, transparent),
+      transparent 98%
+    ),
+    radial-gradient(ellipse 27% 42% at 76% 38%, #ae81ff40, transparent 98%);
+  mask-image:
+    linear-gradient(to right, transparent, #000 14% 86%, transparent),
+    linear-gradient(to bottom, transparent, #000 14% 86%, transparent);
+  mask-composite: intersect;
+}
+@media (max-width: 700px) {
+  .demos:before {
+    background:
+      radial-gradient(ellipse 49% 20% at 50% 20%, var(--glow), transparent),
+      radial-gradient(ellipse 48% 20% at 50% 67%, #ae81ff40, transparent);
+  }
+}
+.device {
+  transform: perspective(1450px) rotateY(-12deg) rotateX(5deg) rotateZ(4deg);
+}
+.device-frame {
+  box-shadow:
+    inset 0 0 0 1px #fff5,
+    0 0 0 2px #979aa6,
+    0 0 0 3px #3a404d,
+    0 5px 0 3px #747987,
+    0 7px 0 3px #343642,
+    0 38px 50px -14px #151e5350,
+    0 14px 26px #131e4536;
+}
+
+.device-frame:before {
+  content: "";
+  position: absolute;
+  width: 1%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  top: 1.4%;
+  left: 50%;
+  background: radial-gradient(#41518c, #0d0e18 60%);
+  box-shadow: 0 0 0 1px #24252b;
+}
+/* Keep the touch preview nearly level so the Android UI stays legible. */
+@media (width < 40rem) {
+  .device {
+    transform: perspective(1450px) rotateY(-5deg) rotateX(2deg) rotateZ(1.5deg);
+  }
+  .hero:before {
+    background:
+      radial-gradient(ellipse 75% 23% at 75% 69%, var(--aqua), transparent),
+      radial-gradient(ellipse 64% 29% at 30% 65%, var(--glow), transparent);
+  }
+}

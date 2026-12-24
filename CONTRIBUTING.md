@@ -18,7 +18,7 @@ Say what you want to work on and what hardware you have. Pick one repository.
 Do not open a huge unsolicited refactor.
 
 Application-layer work (Boringdroid, Smart Dock, XTMapper) is listed on the
-[project map](https://blissos.org/projects.html#apps). Those repos are a better
+[project map](https://blissos.org/projects#apps). Those repos are a better
 first patch than a platform tree if you write Android apps.
 
 ## How to send work
@@ -44,5 +44,5 @@ on company time or using company IP. File the Corporate CLA, list the GitHub
 usernames that are allowed to contribute, and keep that list current.
 
 Product use of Gapps, Native Bridge, Widevine, or other proprietary public
-images is a [licensing](https://blissos.org/licensing.html) matter, not a CLA
+images is a [licensing](https://blissos.org/licensing) matter, not a CLA
 workaround.

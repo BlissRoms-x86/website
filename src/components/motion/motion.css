@@ -1,0 +1,198 @@
+@keyframes transit {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes wake {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    translate: 0;
+    filter: none;
+  }
+}
+@keyframes unfurl {
+  from {
+    clip-path: circle(0 at var(--origin));
+  }
+  to {
+    clip-path: circle(155vmax at var(--origin));
+  }
+}
+@keyframes breathe {
+  0%,
+  100% {
+    scale: 1;
+    opacity: 0.5;
+  }
+  50% {
+    scale: 1.13;
+    opacity: 1;
+  }
+}
+@keyframes blink {
+  50% {
+    background: #75ffed;
+    box-shadow: 0 0 9px #67ead6;
+  }
+}
+@keyframes stamp {
+  from {
+    scale: 1.6;
+    rotate: 18deg;
+    opacity: 0;
+  }
+  70% {
+    scale: 0.93;
+    opacity: 1;
+  }
+  to {
+    scale: 1;
+  }
+}
+@keyframes pop-up {
+  from {
+    translate: 0 15%;
+    scale: 0.88;
+    opacity: 0;
+  }
+}
+@keyframes disc-spin {
+  from {
+    rotate: -110deg;
+    translate: -7% 19%;
+  }
+}
+@keyframes donut-draw {
+  from {
+    --sweep: 0deg;
+  }
+  to {
+    --sweep: 360deg;
+  }
+}
+@keyframes trace {
+  to {
+    background-position: 0% 50%;
+  }
+}
+@property --sweep {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 360deg;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme-transition]:not([data-motion="off"])::view-transition-old(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+  html[data-theme-transition]:not([data-motion="off"])::view-transition-new(root) {
+    animation: unfurl 0.55s cubic-bezier(0.33, 0, 0.2, 1) both;
+    mix-blend-mode: normal;
+  }
+  html:not([data-motion="off"]) {
+    scroll-behavior: smooth;
+
+    .net-description,
+    .story > *,
+    .copy > *,
+    .demo .device {
+      animation: wake 0.64s cubic-bezier(0.22, 0.75, 0.2, 1) backwards;
+    }
+    .story > :nth-child(2),
+    .copy > :nth-child(2) {
+      animation-delay: 0.06s;
+    }
+    .story > :nth-child(3),
+    .copy > :nth-child(3),
+    .demo .device {
+      animation-delay: 0.13s;
+    }
+    .story > :nth-child(n + 4),
+    .copy > :nth-child(n + 4) {
+      animation-delay: 0.19s;
+    }
+    .story h1 em,
+    .copy h1 em {
+      background: linear-gradient(
+          105deg,
+          var(--blue) 35%,
+          color-mix(in srgb, var(--blue), #32e1ff 48%) 49%,
+          var(--blue) 63%
+        )
+        100% 50%/300% 100%;
+      background-clip: text;
+      color: transparent;
+      padding-right: 0.09em;
+      animation: trace 1.65s 0.55s ease-out backwards;
+    }
+    .keyboard kbd {
+      transition:
+        transform 0.09s,
+        background 0.15s,
+        box-shadow 0.12s;
+    }
+    .keyboard kbd:is(:hover, [data-pressed]) {
+      transform: translateY(6px);
+      background: var(--color-bliss-blue);
+      color: white;
+      border-color: var(--color-bliss-cyan);
+      box-shadow:
+        0 1px #00457a,
+        0 5px 8px #34267744;
+    }
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="off"]) .device:hover {
+    transform: perspective(1450px) rotateY(var(--yaw, -4deg)) rotateX(var(--pitch, 1deg))
+      rotateZ(1deg);
+    transition-duration: 0.21s;
+  }
+
+  html:not([data-motion="off"]) .device {
+    transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  html:not([data-motion="off"]) .device:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(
+      circle at var(--shine-x, 50%) var(--shine-y, 35%),
+      #ffffff35,
+      transparent 48%
+    );
+    opacity: 0;
+    transition: opacity 0.32s;
+  }
+  html:not([data-motion="off"]) .device:hover:after {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-toggle {
+    display: none;
+  }
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
+  }
+}
+@media (forced-colors: active) {
+  html .copy h1 em,
+  html .story h1 em {
+    color: CanvasText !important;
+  }
+}
+.keyboard kbd[data-pressed] {
+  background: var(--color-bliss-blue);
+  color: #fff;
+  outline: 2px solid #fff;
+}
