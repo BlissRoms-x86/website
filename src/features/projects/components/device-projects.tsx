@@ -10,13 +10,19 @@ export function DeviceProjects() {
   return (
     <Section id="how-it-flows" layout="split">
       <div>
-        <SectionHeading emphasis="to devices.">From community</SectionHeading>
-        <p>
-          <ActionLink href={externalRoutes.blissLabs}>BlissLabs</ActionLink> hosts the community.{" "}
-          <ActionLink href={externalRoutes.navotpala}>Navotpala Tech</ActionLink> funds
-          infrastructure, contributes patches and offers commercial development, licensing and
-          long-term support.
-        </p>
+        <SectionHeading
+          emphasis="to devices."
+          description={
+            <>
+              <ActionLink href={externalRoutes.blissLabs}>BlissLabs</ActionLink> hosts the
+              community. <ActionLink href={externalRoutes.navotpala}>Navotpala Tech</ActionLink>{" "}
+              funds infrastructure, contributes patches and offers commercial development, licensing
+              and long-term support.
+            </>
+          }
+        >
+          From community
+        </SectionHeading>
         <ResourceLinks
           items={[
             { label: "Support", href: routes.support },

@@ -1,4 +1,5 @@
 import { Section } from "@/components/layout/section";
+import { SectionDescription } from "@/components/layout/section-description";
 import { SectionHeading } from "@/components/layout/section-heading";
 import { ActionLink } from "@/components/ui/action-link";
 
@@ -8,7 +9,7 @@ export function UpgradeNotes() {
   return (
     <Section layout="split">
       <SectionHeading emphasis="Bliss OS?">Already running</SectionHeading>
-      <div className="space-y-5">
+      <SectionDescription className="space-y-5 [h2+&]:mt-0 max-sm:[h2+&]:mt-0">
         <p>
           The next release requires a <strong>clean install</strong>. Older builds can’t upgrade by
           OTA or sideloading.
@@ -22,7 +23,7 @@ export function UpgradeNotes() {
           Hardware vendors can find separate device images and terms at{" "}
           <ActionLink href={externalRoutes.bass}>Bass OS</ActionLink>.
         </p>
-      </div>
+      </SectionDescription>
     </Section>
   );
 }

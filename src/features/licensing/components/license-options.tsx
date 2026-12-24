@@ -11,15 +11,22 @@ import { mailto } from "@/lib/mailto";
 export function LicenseOptions() {
   return (
     <Section contained={false} id="options">
-      <SectionHeading emphasis="license.">Choose a</SectionHeading>
-      <p className="mb-10 border-l-3 border-brand pl-6 max-sm:mb-7 max-sm:pl-4">
-        <strong>
-          Public images with Google services, Native Bridge, Widevine, proprietary fonts or services
-          are for individuals only.
-        </strong>{" "}
-        Companies must obtain a commercial license from Navotpala Tech and any required vendor
-        permissions before deploying these components.
-      </p>
+      <SectionHeading
+        emphasis="license."
+        description={
+          <>
+            <strong>
+              Public images with Google services, Native Bridge, Widevine, proprietary fonts or
+              services are for individuals only.
+            </strong>{" "}
+            Companies must obtain a commercial license from Navotpala Tech and any required vendor
+            permissions before deploying these components.
+          </>
+        }
+        descriptionClassName="mb-10 border-l-3 border-brand pl-6 max-sm:mb-7 max-sm:pl-4"
+      >
+        Choose a
+      </SectionHeading>
       <DescriptionList>
         <div>
           <dt>GNU GPL v3</dt>

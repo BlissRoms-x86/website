@@ -60,8 +60,12 @@ export function ContactForm() {
   }
   return (
     <Section contained={false} id="contact">
-      <SectionHeading emphasis="team.">Ask the</SectionHeading>
-      <p>Tell us what you’re building and how you plan to use Bliss OS.</p>
+      <SectionHeading
+        emphasis="team."
+        description="Tell us what you’re building and how you plan to use Bliss OS."
+      >
+        Ask the
+      </SectionHeading>
       <form
         noValidate
         action={`mailto:${contactEmails.licensing}`}

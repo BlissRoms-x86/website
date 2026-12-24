@@ -1,4 +1,5 @@
 import { Section } from "@/components/layout/section";
+import { SectionDescription } from "@/components/layout/section-description";
 import { SectionHeading } from "@/components/layout/section-heading";
 import { ResourceLinks } from "@/components/ui/resource-links";
 
@@ -11,7 +12,9 @@ export function HardwarePartners() {
     <Section layout="split">
       <SectionHeading emphasis="hardware?">Shipping</SectionHeading>
       <div>
-        <p>Support shared infrastructure or explore branded images, kiosks and commercial terms.</p>
+        <SectionDescription as="p">
+          Support shared infrastructure or explore branded images, kiosks and commercial terms.
+        </SectionDescription>
         <ResourceLinks
           items={[
             {

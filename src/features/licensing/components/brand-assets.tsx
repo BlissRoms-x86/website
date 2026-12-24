@@ -10,11 +10,17 @@ import { site } from "@/config/site";
 export function BrandAssets() {
   return (
     <Section contained={false} id="branding">
-      <SectionHeading emphasis="assets.">Brand</SectionHeading>
-      <p>
-        Please credit <ActionLink href={externalRoutes.blissLabs}>BlissLabs</ActionLink>,{" "}
-        <ActionLink href={site.url}>Bliss OS</ActionLink> and the projects you use.
-      </p>
+      <SectionHeading
+        emphasis="assets."
+        description={
+          <>
+            Please credit <ActionLink href={externalRoutes.blissLabs}>BlissLabs</ActionLink>,{" "}
+            <ActionLink href={site.url}>Bliss OS</ActionLink> and the projects you use.
+          </>
+        }
+      >
+        Brand
+      </SectionHeading>
       <div className="mt-7 flex [&_img]:h-[clamp(72px,9vw,140px)] [&_img]:object-contain [&>div]:grid [&>div]:flex-1 [&>div]:place-items-center [&>div]:bg-soft [&>div]:p-6 max-sm:[&>div]:min-w-0 max-sm:[&>div]:p-4 [&>div:last-child]:bg-[#12162c]">
         <div>
           <AppImage

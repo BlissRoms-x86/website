@@ -14,12 +14,18 @@ export function BackupNotice() {
         !
       </span>
       <div>
-        <SectionHeading emphasis="before switching.">Back up</SectionHeading>
-        <p>
-          The next release requires a clean install. Archived builds can’t upgrade by OTA or
-          sideloading. The <ActionLink href={externalRoutes.docs}>current guides</ActionLink> cover
-          the new codebase.
-        </p>
+        <SectionHeading
+          emphasis="before switching."
+          description={
+            <>
+              The next release requires a clean install. Archived builds can’t upgrade by OTA or
+              sideloading. The <ActionLink href={externalRoutes.docs}>current guides</ActionLink>{" "}
+              cover the new codebase.
+            </>
+          }
+        >
+          Back up
+        </SectionHeading>
       </div>
     </Section>
   );

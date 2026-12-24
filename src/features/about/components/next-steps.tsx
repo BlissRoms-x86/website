@@ -1,4 +1,5 @@
 import { Section } from "@/components/layout/section";
+import { SectionDescription } from "@/components/layout/section-description";
 import { SectionHeading } from "@/components/layout/section-heading";
 import { ActionLink } from "@/components/ui/action-link";
 import { ResourceLinks } from "@/components/ui/resource-links";
@@ -14,12 +15,12 @@ export function NextSteps() {
     >
       <SectionHeading emphasis="next?">What’s</SectionHeading>
       <div className="space-y-5">
-        <p>
+        <SectionDescription as="p">
           {release.availability} while we update the{" "}
           <ActionLink href={externalRoutes.docs}>guides</ActionLink>, secure build servers and test
           hardware. <ActionLink href={routes.download}>Earlier releases</ActionLink> are unsupported
           and won’t upgrade to the new system.
-        </p>
+        </SectionDescription>
         <ResourceLinks
           items={[
             { label: "Release progress", href: routes.status },
